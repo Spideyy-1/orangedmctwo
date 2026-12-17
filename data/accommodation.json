@@ -1,0 +1,730 @@
+{
+ "source": "PDFS/accommodation.pdf",
+ "types": [
+  {
+   "slug": "palace-hotels",
+   "name": "Palace Hotels",
+   "description": "Authentic royal residences run as hotels.",
+   "properties": [
+    "Umaid Bhawan Palace (Jodhpur)",
+    "Rambagh Palace (Jaipur)",
+    "Taj Lake Palace (Udaipur)",
+    "BrijRama Palace (Varanasi)",
+    "Nilambag Palace Hotel (Bhavnagar)",
+    "Taj Usha Kiran Palace (Gwalior)",
+    "The Leela Palace (Chennai)",
+    "The Oberoi Rajgarh Palace (Khajuraho)",
+    "Shahpura Bagh (Shahpura)"
+   ]
+  },
+  {
+   "slug": "heritage-hotels-havelis-manors",
+   "name": "Heritage Hotels, Havelis & Manors",
+   "description": "Restored heritage properties, havelis, manors and colonial-era homes.",
+   "properties": [
+    "Samode Haveli (Jaipur)",
+    "Adigar’s Manor (Kandy)",
+    "Hotel De La Coupole (Sapa)",
+    "Thengal Manor (Jorhat)",
+    "Palais de Mahe (Puducherry)",
+    "The Kandy House (Kandy)",
+    "Fort Bazaar (Galle)",
+    "Rosyth Estate (Kandy)"
+   ]
+  },
+  {
+   "slug": "luxury-boutique-hotels",
+   "name": "Luxury & Boutique Hotels",
+   "description": "International luxury brands and design-led boutique hotels.",
+   "properties": [
+    "Aman Tokyo / Aman Kyoto",
+    "Six Senses (Bhutan)",
+    "Four Seasons (Mumbai; The Nam Hai)",
+    "Park Hyatt (Saigon)",
+    "Capella (Hanoi)",
+    "The Imperial (New Delhi)",
+    "JW Marriott Aerocity",
+    "The Laalee (Jaipur)",
+    "The Postcard Mandalay Hall (Kochi)",
+    "Water Garden Sigiriya",
+    "Wallawwa (Kotugoda)"
+   ]
+  },
+  {
+   "slug": "resorts",
+   "name": "Resorts",
+   "description": "Beach, lake, mountain and wellness resorts.",
+   "properties": [
+    "Evolve Back (Coorg)",
+    "Marari Beach Resort (Mararikulam)",
+    "Kumarakom Lake Resort (Kumarakom)",
+    "Taj Sawai Ranthambore",
+    "Dusit Thani Himalayan Resort (Dhulikhel)",
+    "Soaltee Westend Resort (Chitwan)",
+    "The Fern Gir Forest Resort (Sasan Gir)",
+    "Suryagarh (Jaisalmer)",
+    "The Khyber (Gulmarg)",
+    "Wildflower Hall (Himachal)"
+   ]
+  },
+  {
+   "slug": "safari-lodges-tented-camps",
+   "name": "Safari Lodges & Tented Camps",
+   "description": "Wildlife lodges and luxury tented camps inside or beside the parks.",
+   "properties": [
+    "Banjaar Tola",
+    "A Taj Safari (Kanha)",
+    "Baghvan A Taj Safari (Pench)",
+    "The Oberoi Vindhyavilas Wildlife Resort (Bandhavgarh)",
+    "Wild Coast Tented Lodge (Yala)",
+    "SUJÁN The Serai (Jaisalmer)",
+    "TUTC Chamba Camp Thiksey (Leh) & Diksit (Nubra)",
+    "The Fern Seaside Luxurious Tent Resort (Diu)",
+    "Rann Riders (Dasada)",
+    "Meghauli Serai (Chitwan)"
+   ]
+  },
+  {
+   "slug": "villas-private-homes",
+   "name": "Villas & Private Homes",
+   "description": "Private villas, villas-by-the-night and whole-home buy-outs.",
+   "properties": [
+    "Anantara Quy Nhon Villas (Quy Nhon)",
+    "Taru Villas Villu (Wilpattu)",
+    "Ancient Hue Garden Houses (Hue)",
+    "Griffon’s Nest",
+    "a private bungalow on the Sitara Himalaya estate"
+   ]
+  },
+  {
+   "slug": "houseboats-river-cruises",
+   "name": "Houseboats & River Cruises",
+   "description": "Static houseboats and river-cruise vessels you sleep aboard.",
+   "properties": [
+    "Kumarakom Lake Resort Houseboat (Kerala)",
+    "Orchid Premium Cruise (Halong Bay)"
+   ]
+  },
+  {
+   "slug": "luxury-trains",
+   "name": "Luxury Trains",
+   "description": "The train itself is the hotel — you unpack once.",
+   "properties": [
+    "The Maharajas’ Express – India Panorama; the Darjeeling Toy Train and Nilgiri Blue Mountain Railway"
+   ]
+  },
+  {
+   "slug": "private-islands-complete-buy-outs",
+   "name": "Private Islands & Complete Buy-outs",
+   "description": "An island, a lagoon or a whole shoreline held for one party.",
+   "properties": [
+    "Philippines (Atlas “Private islands” scene)",
+    "the Maldives & Thailand atolls"
+   ]
+  }
+ ],
+ "placesByDestination": {
+  "India": [
+   {
+    "property": "The Taj Mahal",
+    "location": "New Delhi"
+   },
+   {
+    "property": "The Taj Mahal Palace",
+    "location": "Mumbai"
+   },
+   {
+    "property": "The Oberoi",
+    "location": "New Delhi"
+   },
+   {
+    "property": "The Oberoi Amarvilas",
+    "location": "Agra"
+   },
+   {
+    "property": "Oberoi Vindhyavilas Wildlife Resort",
+    "location": "Bandhavgarh"
+   },
+   {
+    "property": "The Oberoi Udaivilas",
+    "location": "Udaipur"
+   },
+   {
+    "property": "The Oberoi Rajgarh Palace",
+    "location": "Khajuraho"
+   },
+   {
+    "property": "ITC Maurya Hotel",
+    "location": "New Delhi"
+   },
+   {
+    "property": "ITC Mughal, a Luxury Collection Resort & Spa",
+    "location": "Agra"
+   },
+   {
+    "property": "ITC Rajputana, a Luxury Collection Hotel",
+    "location": "Jaipur"
+   },
+   {
+    "property": "ITC Narmada",
+    "location": "Ahmedabad"
+   },
+   {
+    "property": "Rambagh Palace",
+    "location": "Jaipur"
+   },
+   {
+    "property": "Umaid Bhawan Palace",
+    "location": "Jodhpur"
+   },
+   {
+    "property": "Taj Lake Palace",
+    "location": "Udaipur"
+   },
+   {
+    "property": "Taj Usha Kiran Palace",
+    "location": "Gwalior"
+   },
+   {
+    "property": "Taj Lakefront",
+    "location": "Bhopal"
+   },
+   {
+    "property": "Taj Santacruz",
+    "location": "Mumbai"
+   },
+   {
+    "property": "Taj Taal Kutir",
+    "location": "Kolkata"
+   },
+   {
+    "property": "Taj Sawai Ranthambore",
+    "location": "Sawai Madhopur"
+   },
+   {
+    "property": "BrijRama Palace",
+    "location": "Varanasi"
+   },
+   {
+    "property": "Samode Haveli",
+    "location": "Jaipur"
+   },
+   {
+    "property": "Hotel Fateh Garh",
+    "location": "Udaipur"
+   },
+   {
+    "property": "RAAS",
+    "location": "Jodhpur"
+   },
+   {
+    "property": "RAAS Chhatrasagar",
+    "location": "Nimaj"
+   },
+   {
+    "property": "Rawla",
+    "location": "Narlai"
+   },
+   {
+    "property": "Mihir Garh",
+    "location": "Rohat"
+   },
+   {
+    "property": "SUJÁN The Serai",
+    "location": "Jaisalmer"
+   },
+   {
+    "property": "Suryagarh",
+    "location": "Jaisalmer"
+   },
+   {
+    "property": "The Laalee",
+    "location": "Jaipur"
+   },
+   {
+    "property": "Shahpura Bagh",
+    "location": "Shahpura, Rajasthan"
+   },
+   {
+    "property": "Andaz Delhi",
+    "location": "Delhi"
+   },
+   {
+    "property": "JW Marriott Hotel Aerocity",
+    "location": "New Delhi"
+   },
+   {
+    "property": "Roseate House",
+    "location": "New Delhi"
+   },
+   {
+    "property": "The Imperial",
+    "location": "New Delhi"
+   },
+   {
+    "property": "The Leela Palace",
+    "location": "Chennai"
+   },
+   {
+    "property": "The Leela Bhartiya City",
+    "location": "Bengaluru"
+   },
+   {
+    "property": "Four Seasons Hotel",
+    "location": "Mumbai"
+   },
+   {
+    "property": "Radisson Blu Plaza Hotel",
+    "location": "Mysore"
+   },
+   {
+    "property": "The Serai Kabini",
+    "location": "Kabini Forest Reserve"
+   },
+   {
+    "property": "Evolve Back",
+    "location": "Coorg"
+   },
+   {
+    "property": "Banjaar Tola, A Taj Safari",
+    "location": "Kanha National Park"
+   },
+   {
+    "property": "Baghvan A Taj Safari",
+    "location": "Pench National Park"
+   },
+   {
+    "property": "TUTC Chamba Camp Thiksey",
+    "location": "Leh"
+   },
+   {
+    "property": "TUTC Chamba Camp Diksit",
+    "location": "Nubra"
+   },
+   {
+    "property": "Misty Hills Cabins",
+    "location": "Pangong"
+   },
+   {
+    "property": "The Haveli Hari Ganga",
+    "location": "Haridwar"
+   },
+   {
+    "property": "Pilibhit House, Haridwar – IHCL SeleQtions",
+    "location": "Haridwar"
+   },
+   {
+    "property": "Anand Kashi by the Ganges",
+    "location": "Rishikesh"
+   },
+   {
+    "property": "Trident Hotel",
+    "location": "Udaipur"
+   },
+   {
+    "property": "Indore Marriott Hotel",
+    "location": "Indore"
+   },
+   {
+    "property": "The LaLiT Temple View",
+    "location": "Khajuraho"
+   },
+   {
+    "property": "Vivanta",
+    "location": "Guwahati"
+   },
+   {
+    "property": "Vivanta Meghalaya",
+    "location": "Shillong"
+   },
+   {
+    "property": "Polo Orchid Resort",
+    "location": "Cherrapunjee"
+   },
+   {
+    "property": "Kaziranga Borgos Resort",
+    "location": "Kaziranga National Park"
+   },
+   {
+    "property": "Borgos Resort and Spa",
+    "location": "Kaziranga National Park"
+   },
+   {
+    "property": "Thengal Manor",
+    "location": "Jorhat"
+   },
+   {
+    "property": "Nilambag Palace Hotel",
+    "location": "Bhavnagar"
+   },
+   {
+    "property": "The Fern Seaside Luxurious Tent Resort",
+    "location": "Diu"
+   },
+   {
+    "property": "The Fern Gir Forest Resort",
+    "location": "Sasan Gir"
+   },
+   {
+    "property": "Sayaji",
+    "location": "Rajkot"
+   },
+   {
+    "property": "Rann Riders",
+    "location": "Dasada"
+   },
+   {
+    "property": "Spice Village",
+    "location": "Thekkady"
+   },
+   {
+    "property": "SpiceTree Munnar",
+    "location": "Munnar"
+   },
+   {
+    "property": "Kumarakom Lake Resort",
+    "location": "Kumarakom"
+   },
+   {
+    "property": "Kumarakom Lake Resort Houseboat",
+    "location": "Kumarakom"
+   },
+   {
+    "property": "Marari Beach Resort",
+    "location": "Mararikulam"
+   },
+   {
+    "property": "Brunton Boatyard",
+    "location": "Kochi"
+   },
+   {
+    "property": "Palais de Mahe",
+    "location": "Puducherry"
+   },
+   {
+    "property": "Svatma",
+    "location": "Thanjavur"
+   },
+   {
+    "property": "Gateway Madurai",
+    "location": "Madurai"
+   },
+   {
+    "property": "The Postcard Mandalay Hall",
+    "location": "Fort Kochi"
+   },
+   {
+    "property": "Sitara Himalaya",
+    "location": "Himalayas"
+   },
+   {
+    "property": "Griffon’s Nest (private bungalow)",
+    "location": "Sitara Himalaya estate"
+   },
+   {
+    "property": "The Khyber",
+    "location": "Gulmarg"
+   },
+   {
+    "property": "Wildflower Hall",
+    "location": "Shimla, Himachal"
+   },
+   {
+    "property": "The Leela Jaisalmer (opens 2027)",
+    "location": "Jaisalmer"
+   }
+  ],
+  "Sri Lanka": [
+   {
+    "property": "Cinnamon Lakeside",
+    "location": "Colombo"
+   },
+   {
+    "property": "Radisson Hotel",
+    "location": "Colombo"
+   },
+   {
+    "property": "Wallawwa",
+    "location": "Kotugoda"
+   },
+   {
+    "property": "Water Garden Sigiriya",
+    "location": "Sigiriya"
+   },
+   {
+    "property": "Water Garden",
+    "location": "Sigiriya"
+   },
+   {
+    "property": "Hotel Sigiriya",
+    "location": "Sigiriya"
+   },
+   {
+    "property": "Jetwing Lake",
+    "location": "Dambulla"
+   },
+   {
+    "property": "Miridiya Lake Resort",
+    "location": "Anuradhapura"
+   },
+   {
+    "property": "The Kandy House",
+    "location": "Kandy"
+   },
+   {
+    "property": "Adigar’s Manor",
+    "location": "Kandy"
+   },
+   {
+    "property": "The Grand Kandyan Hotel",
+    "location": "Kandy"
+   },
+   {
+    "property": "Rosyth Estate",
+    "location": "Kandy highlands"
+   },
+   {
+    "property": "Ceylon Tea Trails",
+    "location": "Dickoya"
+   },
+   {
+    "property": "Ceylon Tea Trails Dunkeld Bungalow",
+    "location": "Hatton"
+   },
+   {
+    "property": "Jetwing St. Andrews",
+    "location": "Nuwara Eliya"
+   },
+   {
+    "property": "Wild Coast Tented Lodge",
+    "location": "Yala"
+   },
+   {
+    "property": "Taru Villas Villu",
+    "location": "Wilpattu National Park"
+   },
+   {
+    "property": "Fort Bazaar",
+    "location": "Galle"
+   },
+   {
+    "property": "Cape Weligama",
+    "location": "Weligama"
+   },
+   {
+    "property": "Cape",
+    "location": "Weligama"
+   }
+  ],
+  "Nepal": [
+   {
+    "property": "Dwarika’s Hotel",
+    "location": "Kathmandu"
+   },
+   {
+    "property": "Dusit Princess Kathmandu",
+    "location": "Kathmandu"
+   },
+   {
+    "property": "Fish Tail Lodge",
+    "location": "Pokhara"
+   },
+   {
+    "property": "Dorje’s Resort & Spa",
+    "location": "Pokhara"
+   },
+   {
+    "property": "Temple Tree Resort & Spa",
+    "location": "Pokhara"
+   },
+   {
+    "property": "Nana Mountain Resort",
+    "location": "Dhampus"
+   },
+   {
+    "property": "Dusit Thani Himalayan Resort",
+    "location": "Dhulikhel"
+   },
+   {
+    "property": "Soaltee Westend Resort",
+    "location": "Chitwan National Park"
+   },
+   {
+    "property": "Meghauli Serai",
+    "location": "Chitwan National Park"
+   }
+  ],
+  "Bhutan": [
+   {
+    "property": "Amankora",
+    "location": "Thimphu"
+   },
+   {
+    "property": "Amankora Gangtey Lodge",
+    "location": "Gangtey"
+   },
+   {
+    "property": "Amankora",
+    "location": "Punakha"
+   },
+   {
+    "property": "Amankora Paro Lodge",
+    "location": "Paro District"
+   },
+   {
+    "property": "Six Senses",
+    "location": "Thimphu"
+   },
+   {
+    "property": "Six Senses",
+    "location": "Gangtey"
+   },
+   {
+    "property": "Six Senses",
+    "location": "Bumthang"
+   },
+   {
+    "property": "Six Senses",
+    "location": "Punakha"
+   },
+   {
+    "property": "Six Senses",
+    "location": "Paro"
+   }
+  ],
+  "Japan": [
+   {
+    "property": "Aman Tokyo",
+    "location": "Tokyo"
+   },
+   {
+    "property": "BELLUSTAR TOKYO, A Pan Pacific Hotel",
+    "location": "Tokyo"
+   },
+   {
+    "property": "Palace Hotel",
+    "location": "Tokyo"
+   },
+   {
+    "property": "Hakone Gora Byakudan / Gora Kadan",
+    "location": "Fuji-Hakone-Izu National Park"
+   },
+   {
+    "property": "Hotel the Mitsui Kyoto, a Luxury Collection Hotel & Spa",
+    "location": "Kyoto"
+   },
+   {
+    "property": "Aman Kyoto",
+    "location": "Kyoto"
+   },
+   {
+    "property": "Hilton",
+    "location": "Hiroshima"
+   },
+   {
+    "property": "Patina",
+    "location": "Osaka"
+   },
+   {
+    "property": "The St. Regis Osaka",
+    "location": "Osaka"
+   }
+  ],
+  "Indochina": [
+   {
+    "property": "Capella Hanoi / Capella",
+    "location": "Hanoi"
+   },
+   {
+    "property": "Sofitel Legend Metropole Hanoi",
+    "location": "Hanoi"
+   },
+   {
+    "property": "Panhou Retreat",
+    "location": "Hoàng Su Phì District, Vietnam"
+   },
+   {
+    "property": "Hoa Cuong Dong Van Hotel",
+    "location": "Dong Van, Vietnam"
+   },
+   {
+    "property": "Auberge de Meo Vac",
+    "location": "Meo Vac, Vietnam"
+   },
+   {
+    "property": "Sapa Horizon Hotel",
+    "location": "Sapa, Vietnam"
+   },
+   {
+    "property": "Hotel De La Coupole",
+    "location": "Sapa, Vietnam"
+   },
+   {
+    "property": "Legacy Yen Tu MGallery",
+    "location": "Quang Ninh Province, Vietnam"
+   },
+   {
+    "property": "Orchid Premium Cruise",
+    "location": "Halong Bay, Vietnam"
+   },
+   {
+    "property": "Ancient Hue Garden Houses",
+    "location": "Hue, Vietnam"
+   },
+   {
+    "property": "Four Seasons Resort The Nam Hai",
+    "location": "Hoi An, Vietnam"
+   },
+   {
+    "property": "Anantara Quy Nhon Villas",
+    "location": "Quy Nhon, Vietnam"
+   },
+   {
+    "property": "Park Hyatt",
+    "location": "Saigon, Vietnam"
+   },
+   {
+    "property": "Raffles Hotel Le Royal",
+    "location": "Phnom Penh, Cambodia"
+   },
+   {
+    "property": "Mayura Hill Hotel & Resort",
+    "location": "Mondulkiri, Cambodia"
+   },
+   {
+    "property": "Soriyabori Resort",
+    "location": "Kratie, Cambodia"
+   },
+   {
+    "property": "Terres Rouges Lodge",
+    "location": "Ratanakiri, Cambodia"
+   }
+  ],
+  "Private Islands & Buy-outs": [
+   {
+    "property": "Unnamed private-island stay",
+    "location": "Philippines (Palawan / Atlas “Private"
+   },
+   {
+    "property": "islands”)",
+    "location": "Atoll resorts & private-island buy-outs"
+   },
+   {
+    "property": "Maldives & Thailand",
+    "location": "Complete buy-outs (island, lagoon, shoreline)"
+   },
+   {
+    "property": "On request — Privé by Orange",
+    "location": "Notes"
+   },
+   {
+    "property": "• Properties are reproduced exactly as named on Orange DMC itinerary pages (their “Hotels” tab) and editorial posts; some",
+    "location": "entries combine a property that appears with and without a city label, or a brand that runs several lodges under one name"
+   },
+   {
+    "property": "(Amankora, Six Senses).",
+    "location": "• “Private islands” is taken from Privé by Orange (“Private islands and complete buyouts”) and the Atlas “Private islands” scene,"
+   }
+  ]
+ }
+}

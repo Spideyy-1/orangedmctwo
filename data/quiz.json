@@ -1,0 +1,16 @@
+{
+ "moods": [
+  {"slug":"slow-horizon","name":"The Slow Horizon","desc":"You travel to exhale. Long breakfasts, unhurried drives and days with nothing planned are where your journey finds its shape.","bestFor":"tea country, quiet coasts, retreat hotels","dests":["sri-lanka","bhutan","japan"],"img":"tea"},
+  {"slug":"trail-seeker","name":"The Trail Seeker","desc":"You want to earn the view. Mountain paths, wild places and early starts make you feel most alive.","bestFor":"Himalayan walks, wildlife parks, active days","dests":["nepal","bhutan","indochina"],"img":"annapurna"},
+  {"slug":"heritage-keeper","name":"The Heritage Keeper","desc":"You are drawn to stories in stone. Palaces, temples and old cities are your way into a place.","bestFor":"royal cities, ancient sites, guided history","dests":["india","sri-lanka","indochina"],"img":"udaipur"},
+  {"slug":"curious-palate","name":"The Curious Palate","desc":"You discover a country through its kitchens and markets. Every meal is a conversation with the people who live there.","bestFor":"markets, cooking with locals, street food","dests":["india","japan","indochina"],"img":"market"},
+  {"slug":"quiet-luxe","name":"The Quiet Luxe","desc":"For you, luxury is privacy and ease. Beautiful rooms, discreet service and a sense that every detail is already handled.","bestFor":"palace hotels, private villas, spa days","dests":["japan","india","sri-lanka"],"img":"suite"}
+ ],
+ "questions": [
+  {"q":"What pace feels right for your next journey?","opts":["Slow, with whole days to simply be","Brisk, with something to climb or cross","Steady, one great site after another","Flexible, wherever the next meal leads","Effortless, everything arranged for me"]},
+  {"q":"How would you like your first morning to begin?","opts":["Tea on a veranda as the mist lifts","A sunrise walk to a mountain viewpoint","An early visit to a temple before the crowds","Breakfast at a busy local market","Breakfast in bed, then the spa"]},
+  {"q":"How do you most like to explore a new place?","opts":["Wandering without a plan","On foot or by bike, off the main roads","With a guide who knows the history","Through the people who cook and trade there","Privately, with a car and driver waiting"]},
+  {"q":"Which evening sounds most like you?","opts":["A quiet dinner as the light fades","Around a fire after a long day outdoors","A performance in an old courtyard","A cooking lesson in a family kitchen","A private dinner set just for us"]},
+  {"q":"Where would you most like to sleep?","opts":["A tea estate bungalow in the hills","A tented camp at the edge of a park","A heritage haveli or former palace","A small boutique hotel in the old town","A villa or suite with its own pool"]}
+ ]
+}

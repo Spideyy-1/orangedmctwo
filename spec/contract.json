@@ -1,0 +1,20 @@
+{
+  "source": "research/primary-reference.md (measured 2026-12-17)",
+  "breakpoints": { "phone": [0, 767], "tablet": [768, 1099], "laptop": [1100, 1599], "wide": [1600, null] },
+  "matchMedia": {
+    "desktop": "(min-width: 1100px) and (hover: hover) and (pointer: fine)",
+    "touch": "(hover: none), (pointer: coarse)",
+    "phone": "(max-width: 767px)",
+    "reduced": "(prefers-reduced-motion: reduce)"
+  },
+  "motion": {
+    "ease": "cubic-bezier(0.215,0.61,0.355,1)", "gsapEase": "power2.out",
+    "durBase": 0.5, "durReveal": 0.7, "durUi": 0.15,
+    "heroInterval": 5.0, "heroSweep": 0.9, "heroNameSwap": 0.65,
+    "lenisLerp": 0.1, "testimonialInterval": 3.0, "quizLoading": 1.8, "quizStep": 0.5,
+    "headerHideAfter": 120, "accomDim": 0.3
+  },
+  "layout": { "logo": 70, "headerHeight": 88, "minTap": 48, "sectionPadDesk": [64, 160], "sectionPadPhone": [56, 88] },
+  "type": { "display": "Noto Serif Display", "body": "Open Sauce One", "script": "Pinyon Script", "ratioH2toBody": 3.4, "ratioDisplayToBody": 7.1 },
+  "palette": { "accent": "#EA672D", "moon": "#F5F1E5", "ink": "#1B1C1B", "teal": "#A6D6D8", "wine": "#702006", "logo": "#F5821F" }
+}

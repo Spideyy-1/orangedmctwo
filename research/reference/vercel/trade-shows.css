@@ -1,0 +1,684 @@
+/* ==========================================================================
+   Orange DMC — Section 6 ("Trade Shows") + Reusable SectionSeam
+   Skin background (#F1DFCC), ink (#1B1C1B), ember (#EA672D) — zero lavender.
+   Sticky star-chart plate (viewBox 0 0 930 608) + 12-city list + 20px ring
+   + 4:5 floating photo card + progressive-blur OKLab horizon seams.
+   ========================================================================== */
+.ts {
+  --ts-bg:           var(--brand-skin, #F1DFCC);
+  --ts-ink:          var(--brand-ink, #1B1C1B);
+  --ts-accent:       var(--brand-orange, #EA672D);
+  --ts-accent-text:  var(--brand-orange-deep, #B84718);
+  --prev-bg:         var(--section5-bg, #1B1C1B);
+  --next-bg:         var(--section7-bg, #EA672D);
+  --ts-font-display: var(--serif);
+  --ts-font-body:    var(--sans);
+  --ts-rule:         color-mix(in srgb, var(--ts-ink) 22%, transparent);
+  --ts-rule-strong:  color-mix(in srgb, var(--ts-ink) 90%, transparent);
+  --ts-grid:         color-mix(in srgb, var(--ts-ink) 14%, transparent);
+  --ts-ease:         cubic-bezier(0.22, 1, 0.36, 1);
+
+  --seam-h:          clamp(160px, 24vh, 280px);
+  --ts-sticky-top:   calc(var(--header-h, 64px) + clamp(24px, 4.5vh, 48px));
+
+  position: relative;
+  z-index: 2;
+  isolation: isolate;
+  overflow-x: clip;
+  background: var(--ts-bg);
+  color: var(--ts-ink);
+  font-family: var(--ts-font-body);
+  padding-top: calc(var(--seam-h) / 2 + 56px);
+  padding-bottom: calc(var(--seam-h) / 2 + 56px);
+  padding-inline: var(--gutter);
+}
+
+/* Decorative edge-fade mask over background chart/stars/grain near seams */
+.ts__bg-grain {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  background-size: 120px 120px;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 20%, #000 80%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 20%, #000 80%, transparent 100%);
+}
+
+/* ==========================================================================
+   Reusable <SectionSeam from to /> — OKLab dissolved horizon + progressive blur
+   ========================================================================== */
+.seam {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: var(--seam-h);
+  z-index: 5;
+  pointer-events: none;
+  overflow: visible;
+}
+.seam--top {
+  top: calc(var(--seam-h) / -2);
+  --from: var(--prev-bg);
+  --to: var(--ts-bg);
+}
+.seam--bottom {
+  bottom: calc(var(--seam-h) / -2);
+  --from: var(--ts-bg);
+  --to: var(--next-bg);
+}
+
+.seam__color {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    var(--from) 0%,
+    color-mix(in oklab, var(--to) 3%, var(--from)) 10%,
+    color-mix(in oklab, var(--to) 12%, var(--from)) 22%,
+    color-mix(in oklab, var(--to) 30%, var(--from)) 36%,
+    color-mix(in oklab, var(--to) 50%, var(--from)) 50%,
+    color-mix(in oklab, var(--to) 70%, var(--from)) 64%,
+    color-mix(in oklab, var(--to) 88%, var(--from)) 78%,
+    color-mix(in oklab, var(--to) 97%, var(--from)) 90%,
+    var(--to) 100%
+  );
+}
+@supports not (color: color-mix(in oklab, red, blue)) {
+  .seam__color {
+    background: linear-gradient(to bottom, var(--from) 0%, var(--to) 100%);
+  }
+}
+
+/* P2/P3 organic aurora ellipses */
+.seam__aurora {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 22%, #000 78%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 22%, #000 78%, transparent 100%);
+}
+.seam__orb {
+  position: absolute;
+  top: 12%;
+  bottom: 12%;
+  width: 68%;
+  border-radius: 50%;
+  filter: blur(56px);
+  will-change: transform;
+}
+.seam__orb--a {
+  left: -14%;
+  background: var(--from);
+  opacity: 0.68;
+  animation: seam-drift-a 18s ease-in-out infinite alternate;
+}
+.seam__orb--b {
+  left: 20%;
+  background: color-mix(in oklab, var(--to) 50%, var(--from));
+  opacity: 0.56;
+  animation: seam-drift-b 18s ease-in-out infinite alternate;
+}
+.seam__orb--c {
+  left: 52%;
+  background: var(--to);
+  opacity: 0.65;
+  animation: seam-drift-a 18s ease-in-out infinite alternate-reverse;
+}
+@keyframes seam-drift-a {
+  from { transform: translateX(-4%); }
+  to   { transform: translateX(4%); }
+}
+@keyframes seam-drift-b {
+  from { transform: translateX(3.5%); }
+  to   { transform: translateX(-3.5%); }
+}
+
+/* Layer 3: Progressive blur (5 stacked <i> layers) */
+.seam__blur {
+  position: absolute;
+  inset: 0;
+}
+.seam__blur i {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+.seam__blur i:nth-child(1) {
+  -webkit-backdrop-filter: blur(1px);
+  backdrop-filter: blur(1px);
+  -webkit-mask-image: linear-gradient(to bottom, transparent calc(50% - 50%), #000 50%, transparent calc(50% + 50%));
+  mask-image: linear-gradient(to bottom, transparent calc(50% - 50%), #000 50%, transparent calc(50% + 50%));
+}
+.seam__blur i:nth-child(2) {
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+  -webkit-mask-image: linear-gradient(to bottom, transparent calc(50% - 40%), #000 50%, transparent calc(50% + 40%));
+  mask-image: linear-gradient(to bottom, transparent calc(50% - 40%), #000 50%, transparent calc(50% + 40%));
+}
+.seam__blur i:nth-child(3) {
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  -webkit-mask-image: linear-gradient(to bottom, transparent calc(50% - 30%), #000 50%, transparent calc(50% + 30%));
+  mask-image: linear-gradient(to bottom, transparent calc(50% - 30%), #000 50%, transparent calc(50% + 30%));
+}
+.seam__blur i:nth-child(4) {
+  -webkit-backdrop-filter: blur(7px);
+  backdrop-filter: blur(7px);
+  -webkit-mask-image: linear-gradient(to bottom, transparent calc(50% - 20%), #000 50%, transparent calc(50% + 20%));
+  mask-image: linear-gradient(to bottom, transparent calc(50% - 20%), #000 50%, transparent calc(50% + 20%));
+}
+.seam__blur i:nth-child(5) {
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  -webkit-mask-image: linear-gradient(to bottom, transparent calc(50% - 10%), #000 50%, transparent calc(50% + 10%));
+  mask-image: linear-gradient(to bottom, transparent calc(50% - 10%), #000 50%, transparent calc(50% + 10%));
+}
+
+/* Layer 4: Dither noise */
+.seam__dither {
+  position: absolute;
+  inset: 0;
+  opacity: 0.036;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='96' height='96' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  background-size: 96px 96px;
+}
+
+@media (pointer: coarse) {
+  .seam__blur i:nth-child(2),
+  .seam__blur i:nth-child(4) {
+    display: none;
+  }
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .seam__aurora,
+  .seam__blur { display: none; }
+}
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  .seam__aurora,
+  .seam__blur { display: none; }
+}
+
+/* ==========================================================================
+   Shell, Intro & 12-Column Grid
+   ========================================================================== */
+.ts__inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+}
+
+.ts__head {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: clamp(18px, 2.4vw, 36px);
+  align-items: end;
+  margin-bottom: clamp(44px, 6.5vw, 92px);
+}
+.ts__head-main {
+  grid-column: 1 / 8;
+}
+.ts__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ts-accent-text);
+}
+.ts__eyebrow::before {
+  content: "";
+  width: 24px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.7;
+}
+.ts__title {
+  margin-top: 16px;
+  font-family: var(--ts-font-display);
+  font-weight: 400;
+  font-size: clamp(2.1rem, 1.1rem + 3vw, 3.85rem);
+  line-height: 1.04;
+  letter-spacing: -0.025em;
+  color: var(--ts-ink);
+}
+.ts__head-aside {
+  grid-column: 8 / 13;
+  display: grid;
+  gap: 10px;
+}
+.ts__intro {
+  font-size: 15.5px;
+  line-height: 1.6;
+  color: color-mix(in srgb, var(--ts-ink) 78%, transparent);
+  max-width: 44ch;
+}
+.ts__note {
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  color: color-mix(in srgb, var(--ts-ink) 62%, transparent);
+}
+
+.ts__grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: clamp(18px, 2.4vw, 36px);
+  align-items: start;
+}
+
+/* ---- Plate column (columns 1-5, CSS sticky only) ---- */
+.ts__platecol {
+  grid-column: 1 / 6;
+  position: sticky;
+  top: var(--ts-sticky-top);
+  align-self: start;
+}
+.ts__plate {
+  position: relative;
+  width: min(100%, calc((100svh - var(--ts-sticky-top) - 24px) * 1.53));
+  color: var(--ts-ink);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 100%);
+}
+.ts__svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  font-family: var(--ts-font-body);
+}
+
+/* SVG chart details */
+.ts__label {
+  font-family: var(--ts-font-body);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  transition: opacity 250ms ease-out, fill 250ms ease-out;
+}
+.ts__labels {
+  opacity: 0;
+  transition: opacity 300ms ease-out;
+}
+.ts__labels.is-ready {
+  opacity: 1;
+}
+.ts__arc {
+  fill: none;
+  stroke: color-mix(in srgb, var(--ts-ink) 80%, transparent);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+  transition: stroke-dashoffset 700ms var(--ts-ease);
+}
+.ts__marker-glyph {
+  transition: transform 200ms var(--ts-ease), opacity 200ms ease-out;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.ts__active-dot {
+  transition: opacity 200ms ease-out, transform 240ms var(--ts-ease);
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.ts__ripple {
+  fill: none;
+  stroke: var(--ts-accent);
+  stroke-width: 1.25;
+  vector-effect: non-scaling-stroke;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: ts-ripple 2.4s ease-out infinite;
+}
+@keyframes ts-ripple {
+  0%   { r: 4; opacity: 0.55; }
+  100% { r: 16; opacity: 0; }
+}
+
+/* ---- List column (columns 7-12) ---- */
+.ts__listcol {
+  grid-column: 7 / 13;
+}
+.ts__list {
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+.ts__list.has-ring {
+  cursor: none;
+}
+
+.ts-row {
+  position: relative;
+}
+.ts-row__inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    "city coords"
+    "line region";
+  gap: 8px 20px;
+  padding: 24px 0 26px;
+  min-height: 128px;
+  align-content: space-between;
+  border-top: 1px solid var(--ts-rule);
+  outline: none;
+}
+.ts-row:last-child .ts-row__inner {
+  border-bottom: 1px solid var(--ts-rule);
+}
+
+/* Active top hairline rule (1.5px ink @ 90%, 320ms) */
+.ts-row__inner::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -1px;
+  height: 1.5px;
+  background: var(--ts-rule-strong);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 320ms var(--ts-ease);
+}
+.ts-row.is-active .ts-row__inner::after,
+.ts-row__inner:focus-visible::after {
+  transform: scaleX(1);
+}
+.ts-row__inner:focus-visible {
+  outline: 2px solid var(--ts-accent-text);
+  outline-offset: 6px;
+  border-radius: 2px;
+}
+
+.ts-row__city {
+  grid-area: city;
+  font-family: var(--ts-font-display);
+  font-weight: 400;
+  font-size: clamp(2.1rem, 3.85vw, 3.6rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--ts-ink);
+  justify-self: start;
+}
+.ts-row__coords {
+  grid-area: coords;
+  align-self: start;
+  padding-top: 8px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  color: color-mix(in srgb, var(--ts-ink) 78%, transparent);
+  transition: opacity 200ms var(--ts-ease);
+}
+.ts-row__line {
+  grid-area: line;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: color-mix(in srgb, var(--ts-ink) 74%, transparent);
+  max-width: 34ch;
+  justify-self: start;
+}
+.ts-row__region {
+  grid-area: region;
+  align-self: end;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: color-mix(in srgb, var(--ts-ink) 80%, transparent);
+  transition: opacity 200ms var(--ts-ease);
+}
+
+/* Past event indicator in metadata without breaking row hierarchy */
+.ts-row.is-past .ts-row__region::before {
+  content: "PAST · ";
+  color: color-mix(in srgb, var(--ts-ink) 52%, transparent);
+}
+
+/* Hide coords & region when floating card is hovering this row (P2) */
+.ts-row.is-card-active .ts-row__coords,
+.ts-row.is-card-active .ts-row__region {
+  opacity: 0;
+}
+
+/* Touch / coarse pointer thumbnail (never shifts layout) */
+.ts-row__thumb {
+  display: none;
+  grid-area: 1 / 2 / 3 / 3;
+  align-self: center;
+  justify-self: end;
+  width: 88px;
+  height: 110px;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 260ms var(--ts-ease);
+}
+
+/* ---- 20x20px Hover Ring (fixed, rAF) ---- */
+.ts-ring {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 20px;
+  height: 20px;
+  margin: -10px 0 0 -10px;
+  border-radius: 50%;
+  border: 1.5px solid var(--ts-accent);
+  background: color-mix(in srgb, var(--ts-accent) 12%, transparent);
+  pointer-events: none;
+  z-index: 52;
+  opacity: 0;
+  transform: translate3d(-100px, -100px, 0) scale(0);
+  transition: opacity 180ms var(--ts-ease);
+}
+.ts-ring.is-visible {
+  opacity: 1;
+}
+
+/* ---- Floating Photo Card (fixed, 4:5 portrait, 1px hairline + 4 corner brackets) ---- */
+.ts-card {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: min(17vw, 240px);
+  pointer-events: none;
+  z-index: 50;
+  opacity: 0;
+  transform: translate3d(-999px, -999px, 0) scale(0.98);
+  transition: opacity 200ms var(--ts-ease);
+}
+.ts-card.is-visible {
+  opacity: 1;
+}
+
+.ts-card__frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  background: color-mix(in srgb, var(--ts-bg) 88%, var(--ts-ink));
+  border: 1px solid color-mix(in srgb, var(--ts-ink) 18%, transparent);
+  overflow: visible;
+}
+.ts-card__tick {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  pointer-events: none;
+  z-index: 3;
+  border-color: color-mix(in srgb, var(--ts-ink) 72%, transparent);
+}
+.ts-card__tick--tl { top: -5px; left: -5px; border-top: 1.5px solid; border-left: 1.5px solid; }
+.ts-card__tick--tr { top: -5px; right: -5px; border-top: 1.5px solid; border-right: 1.5px solid; }
+.ts-card__tick--bl { bottom: -5px; left: -5px; border-bottom: 1.5px solid; border-left: 1.5px solid; }
+.ts-card__tick--br { bottom: -5px; right: -5px; border-bottom: 1.5px solid; border-right: 1.5px solid; }
+
+.ts-card__media {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.ts-card__layer {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  clip-path: inset(0 0 0 0);
+}
+.ts-card__layer.is-wiping {
+  animation: ts-wipe 520ms var(--ts-ease) both;
+}
+@keyframes ts-wipe {
+  from { clip-path: inset(100% 0 0 0); }
+  to   { clip-path: inset(0 0 0 0); }
+}
+.ts-card__layer img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1);
+}
+.ts-card__layer.is-wiping img {
+  animation: ts-img-scale 800ms var(--ts-ease) both;
+}
+@keyframes ts-img-scale {
+  from { transform: scale(1.18); }
+  to   { transform: scale(1); }
+}
+
+.ts-card__cap {
+  margin-top: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+  color: color-mix(in srgb, var(--ts-ink) 78%, transparent);
+}
+
+/* ==========================================================================
+   Responsive breakpoints (§11)
+   ========================================================================== */
+@media (max-width: 1199px) and (min-width: 900px) {
+  .ts-row__city {
+    font-size: clamp(2rem, 3.6vw, 3rem);
+  }
+}
+
+@media (max-width: 899px) {
+  .ts__head {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-bottom: 32px;
+  }
+  .ts__head-main,
+  .ts__head-aside {
+    grid-column: 1;
+  }
+  .ts__grid {
+    display: block;
+  }
+  .ts__platecol {
+    position: sticky;
+    top: calc(var(--header-h, 64px) + 8px);
+    z-index: 6;
+    margin-inline: calc(var(--gutter) * -1);
+    padding: 10px var(--gutter) 24px;
+    background: linear-gradient(to bottom, var(--ts-bg) 82%, transparent 100%);
+  }
+  .ts__plate {
+    width: min(100%, calc(34svh * 1.53));
+    margin-inline: auto;
+  }
+  .ts__caption-text {
+    display: none;
+  }
+  .ts-row__inner {
+    grid-template-columns: 1fr 88px;
+    grid-template-areas:
+      "city thumb"
+      "coords thumb"
+      "line thumb"
+      "region thumb";
+    gap: 4px 16px;
+    min-height: 126px;
+    padding: 20px 0;
+  }
+  .ts-row__coords {
+    padding-top: 2px;
+  }
+  .ts-row__region {
+    justify-self: start;
+    margin-top: 4px;
+  }
+  .ts-row__thumb {
+    display: block;
+    grid-area: thumb;
+    opacity: 0;
+  }
+  .ts-row.is-scroll-active .ts-row__thumb {
+    opacity: 1;
+  }
+}
+
+@media (hover: none), (pointer: coarse) {
+  .ts-ring,
+  .ts-card {
+    display: none !important;
+  }
+  .ts-row__thumb {
+    display: block;
+  }
+  .ts-row.is-scroll-active .ts-row__thumb {
+    opacity: 1;
+  }
+  .ts-row.is-scroll-active .ts-row__coords,
+  .ts-row.is-scroll-active .ts-row__region {
+    opacity: 0;
+  }
+}
+
+/* ---- Reduced motion & High contrast (§14) ---- */
+@media (prefers-reduced-motion: reduce) {
+  .ts__ripple,
+  .seam__orb,
+  .ts-card__layer.is-wiping,
+  .ts-card__layer.is-wiping img {
+    animation: none !important;
+  }
+  .ts__arc,
+  .ts__marker-glyph,
+  .ts__active-dot,
+  .ts__label,
+  .ts-row__inner::after,
+  .ts-row__coords,
+  .ts-row__region,
+  .ts-ring {
+    transition-duration: 0.01ms !important;
+  }
+  .ts-card {
+    transition: opacity 150ms linear !important;
+  }
+}
+
+@media (prefers-contrast: more) {
+  .ts {
+    --ts-rule: color-mix(in srgb, var(--ts-ink) 60%, transparent);
+  }
+  .ts__label {
+    fill: var(--ts-ink) !important;
+    opacity: 0.85 !important;
+  }
+}

@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Privé by Orange | Atlas</title>
+  <meta name="description" content="Privé by Orange is a bespoke luxury travel concierge. Turn the globe and choose a place.">
+  <meta name="theme-color" content="#E8EBEE">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/AlbraGroteskTRIAL-Light.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.css">
+  <link rel="stylesheet" href="css/style.css?v=202611161744">
+  <link rel="icon" href="assets/logo/secondary-dark.png">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.min.js" } }
+  </script>
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Desktop rail -->
+  <nav class="rail" aria-label="Primary">
+    <a class="rail__mark" href="#globe" aria-label="Privé by Orange, back to the globe">
+      <img src="assets/logo/secondary-dark.png" alt="Privé by Orange" width="779" height="839">
+    </a>
+    <ul class="rail__links">
+      <li><a href="#globe" data-nav="globe">Globe</a></li>
+      <li><a href="#places" data-nav="places">Places</a></li>
+      <li><a href="#journey" data-nav="journey">Journeys</a></li>
+    </ul>
+    <a class="rail__enquire" href="#enquire" data-nav="enquire">Enquire</a>
+  </nav>
+
+  <!-- Mobile dock -->
+  <nav class="dock" aria-label="Primary">
+    <a class="dock__mark" href="#globe" aria-label="Privé by Orange, back to the globe">
+      <img src="assets/logo/secondary-dark.png" alt="Privé by Orange" width="779" height="839">
+    </a>
+    <a href="#globe" data-nav="globe">Globe</a>
+    <a href="#places" data-nav="places">Places</a>
+    <a href="#journey" data-nav="journey">Journeys</a>
+    <a class="dock__enquire" href="#enquire" data-nav="enquire">Enquire</a>
+  </nav>
+
+  <main id="main">
+    <!-- 1. Globe -->
+    <section class="hero" id="globe" aria-labelledby="hero-title">
+      <div class="hero__stage" data-globe-stage>
+        <div class="pins" aria-hidden="true"></div>
+        <picture class="hero__fallback">
+          <source media="(max-width: 760px)" srcset="assets/img/antarctica-m.webp">
+          <img src="assets/img/antarctica.webp" alt="" width="2200" height="1467" fetchpriority="high" decoding="async">
+        </picture>
+      </div>
+
+      <header class="hero__top">
+        <a class="hero__logo" href="#globe">
+          <img src="assets/logo/primary-dark.png" alt="Privé by Orange" width="1000" height="319">
+        </a>
+        <p class="hero__hint" aria-hidden="true"><span class="hint-line"></span><span class="hint-text">Drag to turn</span></p>
+      </header>
+
+      <div class="hero__copy">
+        <h1 id="hero-title" class="display">The art of travelling exceptionally.</h1>
+        <p class="hero__sub">Turn the globe. Choose a place.</p>
+      </div>
+
+      <div class="hero__places">
+        <h2 class="hero__places-title" id="places-list-title">Places we are drawn to</h2>
+        <ul class="placelist" aria-labelledby="places-list-title" data-placelist></ul>
+      </div>
+
+      <a class="hero__scroll" href="#intro"><span>Continue</span><span class="hero__scroll-line" aria-hidden="true"></span></a>
+    </section>
+
+    <!-- 2. Intro -->
+    <section class="intro" id="intro" aria-labelledby="intro-title">
+      <div class="intro__inner">
+        <h2 id="intro-title" class="visually-hidden">About Privé</h2>
+        <p class="intro__lead display">Privé by Orange is a bespoke luxury travel concierge, created for those who believe that true luxury lies in the quality of an experience rather than the quantity of options.</p>
+        <div class="intro__side">
+          <p>With a global network and a highly personalised approach, Privé offers end-to-end travel solutions tailored to each client's individual preferences, requirements and priorities. From carefully curated itineraries and exclusive access to seamless travel arrangements, every detail is thoughtfully managed to create experiences that are as distinctive as the people experiencing them.</p>
+          <p>The brand occupies a space where luxury is defined not by extravagance alone, but by the quality of access, depth of personalisation and confidence that every detail is taken care of.</p>
+        </div>
+        <ul class="pillars" aria-label="What we hold to">
+          <li>Quality over quantity.</li>
+          <li>Experiences without compromise.</li>
+          <li>Exclusivity over convention.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. A journey, drawn -->
+    <section class="journey" id="journey" aria-labelledby="journey-title">
+      <div class="journey__map" aria-hidden="true">
+        <svg class="journey__svg" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid meet" data-journey-svg>
+          <defs>
+            <radialGradient id="jfade" cx="50%" cy="50%" r="50%">
+              <stop offset="0.55" stop-color="#fff"></stop>
+              <stop offset="1" stop-color="#000"></stop>
+            </radialGradient>
+            <mask id="jmask" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="1000">
+              <rect width="1000" height="1000" fill="url(#jfade)"></rect>
+            </mask>
+          </defs>
+          <g mask="url(#jmask)">
+            <g class="contours" data-contours></g>
+            <g class="landdots" data-landdots></g>
+          </g>
+          <g class="route" data-route></g>
+          <g class="stops" data-stops></g>
+        </svg>
+        <p class="journey__legend"><span class="legend-line"></span>An illustration of how a journey might unfold</p>
+      </div>
+      <div class="journey__content">
+        <header class="journey__head">
+          <h2 id="journey-title" class="display">A journey, drawn.</h2>
+          <p>Japan beyond Tokyo. From the capital to the quiet north, composed around one traveller.</p>
+        </header>
+        <ol class="stops-list">
+          <li class="stop" data-stop="0">
+            <p class="stop__meta"><span class="stop__n">1</span><span class="tabular">35.68° N, 139.69° E</span></p>
+            <h3 class="stop__name">Tokyo</h3>
+            <p class="stop__line">Arrive, and be met. The capital is only the beginning.</p>
+          </li>
+          <li class="stop" data-stop="1">
+            <p class="stop__meta"><span class="stop__n">2</span><span class="tabular">35.01° N, 135.77° E</span></p>
+            <h3 class="stop__name">Kyoto</h3>
+            <p class="stop__line">Temple gardens in the early hours, before the day begins.</p>
+            <figure class="stop__img">
+              <img src="assets/img/kyoto-m.webp" srcset="assets/img/kyoto-m.webp 1000w, assets/img/kyoto.webp 2200w" sizes="(max-width: 760px) 90vw, 34vw" width="1000" height="667" loading="lazy" decoding="async" alt="A pagoda above Kyoto at dusk, autumn trees in the foreground">
+            </figure>
+          </li>
+          <li class="stop" data-stop="2">
+            <p class="stop__meta"><span class="stop__n">3</span><span class="tabular">34.39° N, 132.46° E</span></p>
+            <h3 class="stop__name">Hiroshima</h3>
+            <p class="stop__line">A day of quiet reflection, then across the water to the islands of the Inland Sea.</p>
+          </li>
+          <li class="stop" data-stop="3">
+            <p class="stop__meta"><span class="stop__n">4</span><span class="tabular">43.06° N, 141.35° E</span></p>
+            <h3 class="stop__name">Hokkaido</h3>
+            <p class="stop__line">North, under fresh powder. The journey ends where the snow is deepest.</p>
+            <figure class="stop__img">
+              <img src="assets/img/hokkaido-m.webp" srcset="assets/img/hokkaido-m.webp 1000w, assets/img/hokkaido.webp 2200w" sizes="(max-width: 760px) 90vw, 34vw" width="1000" height="663" loading="lazy" decoding="async" alt="Snow falling over an old stone warehouse and canal in Hokkaido">
+            </figure>
+          </li>
+        </ol>
+        <p class="journey__note">Illustrative only. Every journey is composed around you, and no two are the same.</p>
+      </div>
+    </section>
+
+    <!-- 4. Places as scenes -->
+    <section class="scenes" id="places" aria-labelledby="scenes-title">
+      <div class="scenes__track">
+      <div class="scenes__bar">
+        <div class="scenes__bar-inner">
+          <h2 id="scenes-title" class="scenes__title">Places we are drawn to</h2>
+          <div class="segments" role="group" aria-label="Go to a place" data-segments></div>
+        </div>
+      </div>
+      <div data-scenes></div>
+      </div>
+      <div class="scenes__outro">
+        <p class="display">A short list, by design.</p>
+        <p>Each is a place we know deeply. More is shared in conversation.</p>
+      </div>
+    </section>
+
+    <!-- 5. Belief -->
+    <section class="belief" id="belief" aria-labelledby="belief-title">
+      <div class="belief__inner">
+        <p class="belief__label" id="belief-title"><span class="belief__dot" aria-hidden="true"></span>Our belief</p>
+        <p class="belief__lead display">Privé was built on a simple belief: the finest journeys begin with understanding the traveller, and then going beyond.</p>
+        <div class="belief__body">
+          <p>We don’t offer everything to everyone. We offer the right thing, thoughtfully, to a select circle of clients who value discretion, detail and an uncompromising standard of service.</p>
+          <p>Every itinerary is made to measure, shaped around individual preferences, priorities and expectations, and nothing is ever off the shelf.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Ways to travel -->
+    <section class="private" id="private" aria-labelledby="private-title">
+      <div class="private__media" data-private-media>
+        <figure class="private__img is-active" data-panel-img="island">
+          <img src="assets/img/philippines-m.webp" srcset="assets/img/philippines-m.webp 1000w, assets/img/philippines.webp 2200w" sizes="(max-width: 760px) 100vw, 55vw" width="1000" height="621" loading="lazy" decoding="async" alt="A wooden jetty leading out to a small palm-covered island">
+        </figure>
+        <figure class="private__img" data-panel-img="sea">
+          <img src="assets/img/vanuatu-coast-m.webp" srcset="assets/img/vanuatu-coast-m.webp 1000w, assets/img/vanuatu-coast.webp 2200w" sizes="(max-width: 760px) 100vw, 55vw" width="1000" height="750" loading="lazy" decoding="async" alt="Clear turquoise water meeting a palm-lined shore, seen from above">
+        </figure>
+        <figure class="private__img" data-panel-img="air">
+          <img src="assets/img/patagonia-m.webp" srcset="assets/img/patagonia-m.webp 1000w, assets/img/patagonia.webp 2200w" sizes="(max-width: 760px) 100vw, 55vw" width="1000" height="643" loading="lazy" decoding="async" alt="Granite peaks above autumn slopes under a wide sky">
+        </figure>
+        <figure class="private__img" data-panel-img="occasion">
+          <img src="assets/img/ice-cave-m.webp" srcset="assets/img/ice-cave-m.webp 1000w, assets/img/ice-cave.webp 2200w" sizes="(max-width: 760px) 100vw, 55vw" width="1000" height="1250" loading="lazy" decoding="async" alt="A lone figure standing at the mouth of a blue ice cave">
+        </figure>
+      </div>
+      <div class="private__content">
+        <h2 id="private-title" class="display">Every journey, distinctly yours.</h2>
+        <p class="private__intro">With a global network and a deeply personal approach, Privé manages travel end to end. From carefully curated itineraries and exclusive access to seamless arrangements on the ground, every detail is looked after, so that the only thing left for you to do is enjoy the journey.</p>
+        <p class="private__intro private__intro--b">Whether it is a honeymoon, a multigenerational family holiday, a milestone celebration or a return home with loved ones, each journey is designed to be as distinctive as the people experiencing it.</p>
+        <div class="segmented" role="tablist" aria-label="Ways to travel">
+          <button class="segmented__btn" role="tab" id="tab-island" aria-controls="panel-island" aria-selected="true">Island</button>
+          <button class="segmented__btn" role="tab" id="tab-sea" aria-controls="panel-sea" aria-selected="false" tabindex="-1">Sea</button>
+          <button class="segmented__btn" role="tab" id="tab-air" aria-controls="panel-air" aria-selected="false" tabindex="-1">Air</button>
+          <button class="segmented__btn" role="tab" id="tab-occasion" aria-controls="panel-occasion" aria-selected="false" tabindex="-1">Occasion</button>
+          <span class="segmented__thumb" aria-hidden="true"></span>
+        </div>
+        <div class="private__panels">
+          <div class="private__panel" role="tabpanel" id="panel-island" aria-labelledby="tab-island" tabindex="0">
+            <h3>Private islands and complete buyouts</h3>
+            <p>An island, a lagoon, a whole shoreline held for you and the people you choose to bring.</p>
+          </div>
+          <div class="private__panel" role="tabpanel" id="panel-sea" aria-labelledby="tab-sea" tabindex="0" hidden>
+            <h3>Private yachts</h3>
+            <p>Days set by the water and the weather, with nowhere you have to be.</p>
+          </div>
+          <div class="private__panel" role="tabpanel" id="panel-air" aria-labelledby="tab-air" tabindex="0" hidden>
+            <h3>Private jets and chartered aircraft</h3>
+            <p>The far places, reached on your own schedule, from the first departure to the journey home.</p>
+          </div>
+          <div class="private__panel" role="tabpanel" id="panel-occasion" aria-labelledby="tab-occasion" tabindex="0" hidden>
+            <h3>Milestone celebrations</h3>
+            <p>A birthday, an anniversary, a gathering of family or a close circle of friends. A thirtieth on a private island in the Philippines, for instance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Your private travel concierge -->
+    <section class="always" id="concierge" aria-labelledby="always-title">
+      <div class="always__inner">
+        <div class="always__mark" aria-hidden="true">
+          <svg class="always__dial" viewBox="-120 -120 240 240" data-always-dial>
+            <circle r="108" class="always__ring"></circle>
+            <g data-always-ticks></g>
+            <g data-always-hand><line x1="0" y1="-66" x2="0" y2="-100" class="always__hand"></line><circle cx="0" cy="-108" r="4.5" class="always__tip"></circle></g>
+            <circle r="3.5" class="always__hub"></circle>
+          </svg>
+          <p class="always__num display tabular">24/7</p>
+        </div>
+        <div class="always__copy">
+          <h2 id="always-title" class="display">Your private travel concierge.</h2>
+          <p class="always__lead">Think of Privé as a trusted presence always at your side: someone who knows your preferences, anticipates your needs and is available around the clock, 24 hours a day, 7 days a week.</p>
+          <p>Our relationships are built on discretion, reliability and a quiet confidence that every detail is taken care of. Luxury here is not defined by extravagance alone, but by the quality of access, the depth of personalisation and the ease with which it all comes together.</p>
+          <ul class="always__clocks" aria-label="Local time now" data-always-clocks></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Values -->
+    <section class="compass" id="attributes" aria-labelledby="compass-title">
+      <div class="compass__sticky">
+        <div class="compass__head">
+          <h2 id="compass-title" class="display">What we stand for.</h2>
+          <p>Five bearings that guide every journey.</p>
+        </div>
+        <div class="compass__dial" aria-hidden="true">
+          <svg viewBox="-300 -300 600 600" class="compass__svg">
+            <circle r="236" class="dial-ring"></circle>
+            <circle r="178" class="dial-ring dial-ring--inner"></circle>
+            <g class="dial-ticks" data-ticks></g>
+            <g class="dial-majors" data-majors></g>
+            <g class="dial-needle" data-needle>
+              <line x1="0" y1="0" x2="0" y2="-236" class="needle-line"></line>
+              <circle cx="0" cy="-236" r="6" class="needle-tip"></circle>
+            </g>
+            <circle r="4" class="dial-centre"></circle>
+          </svg>
+          <div class="dial-labels" data-dial-labels></div>
+        </div>
+        <ul class="bearings" data-bearings>
+          <li class="bearing is-active">
+            <h3>Exclusive</h3>
+            <p>Access to carefully curated experiences and a select circle of clientele.</p>
+          </li>
+          <li class="bearing">
+            <h3>Personalised</h3>
+            <p>Journeys shaped around individual preferences, priorities and expectations.</p>
+          </li>
+          <li class="bearing">
+            <h3>Discerning</h3>
+            <p>Quality, detail and thoughtful curation over volume and convention.</p>
+          </li>
+          <li class="bearing">
+            <h3>Seamless</h3>
+            <p>Complete end-to-end solutions with effortless execution.</p>
+          </li>
+          <li class="bearing">
+            <h3>Trustworthy</h3>
+            <p>Lasting relationships built on discretion, reliability and uncompromising service.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 9. Every detail matters -->
+    <section class="begin" id="begin" aria-labelledby="begin-title">
+      <div class="begin__head">
+        <h2 id="begin-title" class="display">Every detail matters.</h2>
+        <p>We believe in thoughtful curation over volume and in lasting relationships over transactions. We choose to work with fewer clients so that each one receives our complete attention, and this is the standard we hold ourselves to, always.</p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step__node" aria-hidden="true"></span>
+          <p class="step__n">1</p>
+          <h3>A private conversation</h3>
+          <p>We begin by understanding you. Where, when, with whom, and what matters most.</p>
+        </li>
+        <li class="step">
+          <span class="step__node" aria-hidden="true"></span>
+          <p class="step__n">2</p>
+          <h3>A journey composed for you</h3>
+          <p>Itinerary, access and arrangements, shaped around your preferences and priorities.</p>
+        </li>
+        <li class="step">
+          <span class="step__node" aria-hidden="true"></span>
+          <p class="step__n">3</p>
+          <h3>Every detail, handled</h3>
+          <p>End to end, from first arrival to the journey home, with a person you know always within reach.</p>
+        </li>
+        <li class="steps__line" aria-hidden="true"><span></span></li>
+      </ol>
+    </section>
+
+    <!-- 10. Travel, redesigned -->
+    <section class="heritage" id="heritage" aria-labelledby="heritage-title">
+      <div class="heritage__route" aria-hidden="true">
+        <span class="heritage__stop"><span class="heritage__dot"></span>Orange DMC</span>
+        <span class="heritage__line"><span></span></span>
+        <span class="heritage__stop heritage__stop--on"><span class="heritage__dot"></span>Privé by Orange</span>
+      </div>
+      <div class="heritage__copy">
+        <h2 id="heritage-title" class="display">Travel, redesigned.</h2>
+        <p>Privé by Orange is the newest chapter from the team behind Orange DMC, bringing the same service-first ethos to outbound travel, with a sharper focus on the individual traveller. The full experience will be revealed soon.</p>
+      </div>
+    </section>
+
+    <!-- 11. Be among the first to know -->
+    <section class="enquire" id="enquire" aria-labelledby="enquire-title">
+      <div class="enquire__intro">
+        <h2 id="enquire-title" class="display">Be among the first to know</h2>
+        <p>If you would like a private introduction when Privé opens its doors, leave us your details and a member of our team will be in touch personally.</p>
+        <p class="enquire__close display">Every journey, distinctly yours.</p>
+        <div class="concierge">
+          <p class="concierge__label">Speak with our concierge</p>
+          <a class="concierge__phone tabular" href="tel:+919667796420">+91 96677 96420</a>
+          <a class="concierge__email" href="mailto:concierge@privebyorange.com" data-placeholder="true">concierge@privebyorange.com</a>
+        </div>
+      </div>
+      <form class="form" data-form novalidate>
+        <fieldset class="form__chips">
+          <legend>I am thinking of <span class="form__opt">(optional)</span></legend>
+          <div class="chips" data-chips></div>
+        </fieldset>
+        <div class="form__grid">
+          <div class="field">
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" autocapitalize="words" enterkeyhint="next" required>
+          </div>
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" enterkeyhint="next" required>
+          </div>
+          <div class="field">
+            <label for="f-phone">Phone <span class="form__opt">(optional)</span></label>
+            <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" enterkeyhint="next">
+          </div>
+          <div class="field field--full">
+            <label for="f-notes">Anything you would like us to know <span class="form__opt">(optional)</span></label>
+            <textarea id="f-notes" name="notes" rows="3"></textarea>
+          </div>
+        </div>
+        <div class="form__foot">
+          <button class="btn btn--brick" type="submit">Request a private introduction</button>
+        </div>
+        <p class="form__error" data-form-error role="alert" hidden></p>
+      </form>
+      <div class="form__thanks" data-thanks hidden tabindex="-1">
+        <p class="display">Thank you.</p>
+        <p>A member of our team will be in touch personally.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <img src="assets/logo/primary-dark.png" alt="Privé by Orange" width="1000" height="319" loading="lazy" decoding="async">
+      <p class="footer__line">The art of travelling exceptionally.</p>
+    </div>
+    <nav class="footer__nav" aria-label="Footer">
+      <a href="#globe">Globe</a>
+      <a href="#places">Places</a>
+      <a href="#journey">Journeys</a>
+      <a href="#private">Ways to travel</a>
+      <a href="#concierge">Your concierge</a>
+      <a href="#enquire">Enquire</a>
+    </nav>
+    <div class="footer__contact">
+      <a class="tabular" href="tel:+919667796420">+91 96677 96420</a>
+      <a href="mailto:concierge@privebyorange.com" data-placeholder="true">concierge@privebyorange.com</a>
+    </div>
+    <div class="footer__base">
+      <p>Privé by Orange, from the house of Orange DMC.</p>
+      <p>Copyright Privé by Orange. Land data from Natural Earth. Photography from Unsplash.</p>
+    </div>
+  </footer>
+
+  <!-- Place panel: side panel on desktop, bottom sheet on mobile -->
+  <aside class="panel" id="place-panel" role="dialog" aria-modal="false" aria-labelledby="panel-title" hidden>
+    <div class="panel__handle" aria-hidden="true"></div>
+    <button class="panel__close" type="button" data-panel-close aria-label="Close place details">
+      <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg>
+    </button>
+    <div class="panel__media" data-panel-media></div>
+    <div class="panel__body">
+      <p class="panel__region" data-panel-region></p>
+      <h2 class="panel__title display" id="panel-title" tabindex="-1" data-panel-title></h2>
+      <dl class="panel__data">
+        <div><dt>Coordinates</dt><dd class="tabular" data-panel-coord></dd></div>
+        <div><dt>Local time</dt><dd class="tabular" data-panel-time></dd></div>
+      </dl>
+      <p class="panel__lead" data-panel-lead></p>
+      <p class="panel__line" data-panel-line></p>
+      <canvas class="panel__locator" data-panel-locator role="img" aria-label=""></canvas>
+      <div class="panel__actions">
+        <a class="btn btn--brick" href="#enquire" data-panel-plan>Plan this with us</a>
+        <div class="panel__nav">
+          <button type="button" class="panel__step" data-panel-prev aria-label="Previous place">
+            <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M12 4l-6 6 6 6" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>
+          </button>
+          <button type="button" class="panel__step" data-panel-next aria-label="Next place">
+            <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M8 4l6 6-6 6" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+  <script type="module" src="js/main.js?v=202611161744"></script>
+</body>
+</html>

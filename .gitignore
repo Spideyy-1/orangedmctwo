@@ -1,0 +1,11 @@
+research/ref-shots/
+research/node_modules/
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Duplicate / archive bloat
+details/
+*.zip
+

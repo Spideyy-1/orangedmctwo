@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Travel Mood Quiz | Orange DMC</title>
+<meta name="description" content="Five questions to find the Orange DMC journeys that match your travel mood.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1B1C1B">
+<link rel="icon" href="assets/img/orange-dmc/orange-dmc-destination-management-logo-orange.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wght@0,300..500;1,300..500&family=Pinyon+Script&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-light">
+<main id="main" class="quiz">
+<section class="quiz__intro" aria-labelledby="quiz-t">
+<h1 id="quiz-t" class="display">Explore Your Travel Mood</h1>
+<div><p>Tell us how you like to travel, from the pace of your days to where you rest at night, and we’ll suggest Orange DMC journeys made for your mood.</p>
+<button class="btn" data-start style="margin-top:28px">Start Quiz</button></div>
+<div class="quiz__slots"><figure class="quiz__slot"><div class="media"><img src="assets/img/site/tea-640.jpg" srcset="assets/img/site/tea-640.jpg 640w, assets/img/site/tea-1280.jpg 1280w" sizes="(min-width:1100px) 30vw, 33vw" width="640" height="960" alt="Tea hills in Sri Lanka" loading="lazy" decoding="async"></div><figcaption><span>Hatton, Sri Lanka</span><span>1/3</span></figcaption></figure><figure class="quiz__slot"><div class="media"><img src="assets/img/site/market-640.jpg" srcset="assets/img/site/market-640.jpg 640w, assets/img/site/market-1280.jpg 1280w" sizes="(min-width:1100px) 30vw, 33vw" width="640" height="960" alt="A market street in Rajasthan" loading="lazy" decoding="async"></div><figcaption><span>Bhangarh, India</span><span>2/3</span></figcaption></figure><figure class="quiz__slot"><div class="media"><img src="assets/img/site/kinkaku-640.jpg" srcset="assets/img/site/kinkaku-640.jpg 640w, assets/img/site/kinkaku-1280.jpg 1280w" sizes="(min-width:1100px) 30vw, 33vw" width="640" height="960" alt="Kinkaku-ji temple in autumn" loading="lazy" decoding="async"></div><figcaption><span>Kyoto, Japan</span><span>3/3</span></figcaption></figure></div>
+</section>
+<section class="quiz__stage" hidden aria-live="polite">
+<div class="quiz__aside media"><img src="assets/img/site/boudha-1280.jpg" width="1280" height="853" alt="" loading="lazy" decoding="async"></div>
+<div class="quiz__card"></div>
+</section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="data/site-data.js" defer></script>
+<script src="app.js" defer></script>
+<script src="quiz.js" defer></script><script>addEventListener('DOMContentLoaded',()=>ODMC.boot(quizPage));</script>
+</body>
+</html>

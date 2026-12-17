@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Itineraries | Orange DMC</title>
+<meta name="description" content="Explore Orange DMC journeys across India, Sri Lanka, Nepal, Bhutan, Japan and Indochina.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1B1C1B">
+<link rel="icon" href="assets/img/orange-dmc/orange-dmc-destination-management-logo-orange.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wght@0,300..500;1,300..500&family=Pinyon+Script&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="">
+<main id="main">
+<section class="hero hero--inner">
+<div class="hero__media"><video autoplay muted loop playsinline preload="metadata" poster="assets/video/orange-home-poster.jpg" width="1280" height="720" data-autoplay><source src="assets/video/orange-home-1280.mp4" type="video/mp4"></video></div>
+<div class="hero__caption"><h1 class="hero__name"><span class="hero__mask"><span>Journeys, mapped</span></span></h1><p class="hero__place"><span class="hero__mask"><span>Six destinations, one team that knows them by heart.</span></span></p></div>
+<a class="hero__cue" href="#map">Scroll to the map</a></section>
+<section class="section" id="map" aria-labelledby="map-t"><div class="wrap">
+<div class="head head--split"><div><span class="label">Where we travel</span><h2 id="map-t" class="h2" style="margin-top:12px">Choose a destination</h2></div>
+<p style="max-width:46ch">Hover or tap a country to begin. Indochina brings Vietnam, Cambodia and Laos together as one journey.</p></div>
+<div class="dmap"><div class="dmap__frame" role="group" aria-label="Map of our destinations"><canvas class="dmap__dots" aria-hidden="true"></canvas><span class="dmap__tick dmap__tick--tl" aria-hidden="true"></span><span class="dmap__tick dmap__tick--tr" aria-hidden="true"></span><span class="dmap__tick dmap__tick--bl" aria-hidden="true"></span><span class="dmap__tick dmap__tick--br" aria-hidden="true"></span><p class="dmap__coord" aria-hidden="true"></p><a class="dmap__open" hidden href="#">Open</a></div>
+<div class="dmap__chips" role="group" aria-label="Destinations"></div>
+<p class="dmap__prompt" hidden>Your suggested journey is waiting here. Open the highlighted destination to see it.</p></div>
+</div></section>
+<section class="section" style="padding-top:0" aria-labelledby="cards-t"><div class="wrap">
+<h2 id="cards-t" class="h2" style="margin-bottom:40px">All destinations</h2><div class="cards"></div></div></section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="data/site-data.js" defer></script>
+<script src="app.js" defer></script>
+<script src="assets/vendor/topojson-client.min.js" defer></script><script src="assets/data/countries-110m.js" defer></script><script src="itineraries.js" defer></script><script>addEventListener('DOMContentLoaded',()=>ODMC.boot(itinerariesPage));</script>
+</body>
+</html>

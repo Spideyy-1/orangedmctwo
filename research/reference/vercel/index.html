@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Orange DMC — Travel, redesigned</title>
+  <meta name="description" content="Orange DMC is a leading destination management company crafting bespoke, tailor-made journeys across the Indian Subcontinent, Southeast Asia, Japan and the Indian Ocean. Luxury is in the Experience.">
+  <meta name="theme-color" content="#1B1C1B">
+  <meta name="color-scheme" content="dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Orange DMC">
+  <meta property="og:title" content="Orange DMC — Travel, redesigned">
+  <meta property="og:description" content="Bespoke, tailor-made journeys across the Indian Subcontinent, Southeast Asia, Japan and the Indian Ocean. Luxury is in the Experience.">
+  <meta property="og:image" content="https://orangedmc.com/wp-content/uploads/2026/03/Qutub-Minar.webp">
+
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('motion');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://orangedmc.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.css">
+  <link rel="preload" as="image" href="https://orangedmc.com/wp-content/uploads/2026/03/Qutub-Minar.webp" fetchpriority="high">
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/global-presence.css">
+  <link rel="stylesheet" href="css/trade-shows.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3-array@3/dist/d3-array.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3-geo@3/dist/d3-geo.min.js" defer></script>
+</head>
+<body>
+
+  <!-- Preloader — Sand (unchanged from 82): grains drift in and settle into the emblem -->
+  <div class="preload" id="preload" data-preload aria-hidden="true">
+    <canvas class="preload__canvas" data-preload-canvas aria-hidden="true"></canvas>
+    <div class="preload__lockup" data-preload-lockup>
+      <img class="preload__mark" data-preload-mark src="assets/logo/orange-dmc-emblem.svg" alt="" width="130" height="130" fetchpriority="high" decoding="async">
+      <p class="preload__name">Orange DMC</p>
+    </div>
+  </div>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Chrome: logo sits in the hero only, the glass Menu button stays with you (unchanged from 82) -->
+  <header class="chrome">
+    <a class="chrome__logo" href="#top" aria-label="Orange DMC, back to top">
+      <img src="https://orangedmc.com/wp-content/uploads/2025/11/orange-dmc-destination-management-logo-white.svg" alt="Orange — The Destination Management Company" width="260" height="60">
+    </a>
+    <button class="menu-btn glass" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="menu-btn__label">Menu</span>
+      <span class="menu-btn__lines" aria-hidden="true"><i></i><i></i></span>
+    </button>
+  </header>
+
+  <!-- Full-screen glass menu (unchanged from 82) -->
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+    <div class="menu__veil" aria-hidden="true"></div>
+    <div class="menu__inner">
+      <div class="menu__top">
+        <img class="menu__logo" src="https://orangedmc.com/wp-content/uploads/2025/11/orange-dmc-destination-management-logo-white.svg" alt="Orange — The Destination Management Company" width="260" height="60">
+        <button class="menu-close glass" type="button">Close</button>
+      </div>
+      <nav class="menu__nav" aria-label="Primary">
+        <ul>
+          <li><a href="#top">The Orange standard</a></li>
+          <li><a href="#globe">Turn the globe</a></li>
+          <li><a href="#places">Places we are drawn to</a></li>
+          <li><a href="IT1/index.html">Itineraries</a></li>
+          <li><a href="#journey">How we travel</a></li>
+          <li><a href="#travelers">Travellers’ stories</a></li>
+          <li><a href="#enquire">Start planning</a></li>
+        </ul>
+      </nav>
+      <div class="menu__foot">
+        <p class="menu__concierge">Speak with our concierge <a href="tel:+911244225786">+91 124 4225786</a></p>
+        <p class="menu__lineage">The Destination Management Company</p>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ==================================================================
+         SECTION 1 · HERO — locked, verbatim from folder 82
+         ================================================================== -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__media">
+        <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="https://orangedmc.com/wp-content/uploads/2026/03/Qutub-Minar.webp">
+          <source src="https://orangedmc.com/wp-content/uploads/2026/02/HOME-Orange-DMC.mp4" type="video/mp4">
+        </video>
+        <div class="hero__lens" aria-hidden="true"></div>
+        <div class="hero__scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero__content">
+        <h1 class="hero__title" id="hero-title">
+          <span class="line"><span>Transcending</span></span>
+          <span class="line line--italic"><span>Travel.</span></span>
+        </h1>
+        <p class="hero__sub">Luxury is in the Experience.</p>
+        <a class="hero__cta link" href="#enquire">Plan your journey</a>
+      </div>
+
+      <p class="hero__hint" aria-hidden="true"><span class="hint-fine">Move to look closer</span><span class="hint-touch">Touch to look closer</span></p>
+      <div class="hero__cue" aria-hidden="true"><span></span></div>
+      <p class="sr-only">A cinematic journey across the Indian Subcontinent, Southeast Asia and Japan.</p>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 2 · GLOBAL PRESENCE — cream editorial 2D orthographic atlas
+         ================================================================== -->
+    <section class="gp" id="globe" aria-labelledby="gp-title">
+      <div class="gp__wash" aria-hidden="true"></div>
+      <div class="gp__noise" aria-hidden="true"></div>
+
+      <div class="gp__stage" data-gp-stage aria-hidden="true">
+        <svg class="gp__orbit" data-gp-orbit aria-hidden="true"></svg>
+        <div class="gp__poster" data-gp-poster aria-hidden="true"></div>
+        <div class="gp__halo" data-gp-halo aria-hidden="true"></div>
+        <div class="gp__canvas-wrap" data-gp-canvas-wrap>
+          <canvas class="gp__canvas" data-gp-canvas aria-hidden="true"></canvas>
+        </div>
+        <div class="gp__sheen" data-gp-sheen aria-hidden="true"></div>
+      </div>
+
+      <div class="gp__shell">
+        <div class="gp__top">
+          <div class="gp__intro" data-gp-intro>
+            <p class="gp__eyebrow">The world, turned toward you</p>
+            <h2 class="gp__title" id="gp-title">The art of travelling exceptionally.</h2>
+            <p class="gp__desc">Orange DMC designs tailor-made journeys across the Indian Subcontinent, Southeast Asia, Japan and the Indian Ocean.</p>
+            <a class="gp__cta" href="#enquire">Start planning</a>
+          </div>
+
+          <div class="gp__detail" data-gp-detail>
+            <div class="gp__detail-inner" data-gp-detail-inner>
+              <p class="gp__place-eyebrow" data-gp-place-eyebrow>GURUGRAM, DELHI NCR, INDIA</p>
+              <p class="gp__address" data-gp-address>Spaze Platinum Towers, 1013<br>Sector 47, Gurugram 122018</p>
+              <p class="gp__summary" data-gp-summary>Dynamic, dramatic and deep. India keeps evolving at every turn.</p>
+              <a class="gp__explore" data-gp-explore href="https://orangedmc.com/destinations/india/" target="_blank" rel="noopener noreferrer">Explore <span class="sr-only">India</span><span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+
+          <div class="gp__clock" data-gp-clock aria-hidden="true">
+            <div class="gp__date-row">
+              <span class="gp__tz" data-gp-tz>IST</span>
+              <span class="gp__date" data-gp-date>15 December</span>
+            </div>
+            <div class="gp__time">
+              <span class="gp__digit-slot"><span class="gp__digit-track" data-gp-digit>-</span></span><span class="gp__digit-slot"><span class="gp__digit-track" data-gp-digit>-</span></span><span class="gp__colon">:</span><span class="gp__digit-slot"><span class="gp__digit-track" data-gp-digit>-</span></span><span class="gp__digit-slot"><span class="gp__digit-track" data-gp-digit>-</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gp__spacer" aria-hidden="true"></div>
+
+        <nav class="gp__nav" data-gp-nav aria-label="Locations">
+          <ul class="gp__list" data-gp-list></ul>
+        </nav>
+      </div>
+
+      <p class="sr-only" role="status" aria-live="polite" data-gp-live></p>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 3 · DESTINATION STORYTELLING — pinned, scroll-driven
+         ================================================================== -->
+    <section class="places" id="places" aria-labelledby="places-title">
+      <div class="places__stage">
+        <div class="places__head">
+          <p class="places__label" id="places-title">Places we are drawn to</p>
+          <div class="places__segments" data-segments aria-label="Destinations">
+            <button class="places__seg" type="button" data-go="0" aria-label="India"><span></span></button>
+            <button class="places__seg" type="button" data-go="1" aria-label="Sri Lanka"><span></span></button>
+            <button class="places__seg" type="button" data-go="2" aria-label="Bhutan"><span></span></button>
+            <button class="places__seg" type="button" data-go="3" aria-label="Nepal"><span></span></button>
+            <button class="places__seg" type="button" data-go="4" aria-label="Indochina"><span></span></button>
+            <button class="places__seg" type="button" data-go="5" aria-label="Japan"><span></span></button>
+          </div>
+        </div>
+
+        <article class="place" data-key="india" data-index="0" aria-label="India">
+          <div class="place__media"><img src="https://orangedmc.com/wp-content/uploads/2025/12/raimond-klavins-0xQ1H6xMak4-unsplash.webp" alt="Carved temple detail in India" width="2200" height="1400" loading="lazy" decoding="async"></div>
+          <div class="place__caption">
+            <p class="place__place">Heart of Cultures</p>
+            <h3 class="place__name">India</h3>
+            <p class="place__line">Dynamic. Dramatic. Deep. India keeps evolving at every turn.</p>
+          </div>
+          <div class="place__meta">
+            <p class="place__coords">28.61° N, 77.21° E</p>
+            <p class="place__time">Local time <b data-time="Asia/Kolkata">--:--</b></p>
+            <a class="btn btn--ghost place__plan" href="#enquire">Plan this with us</a>
+          </div>
+        </article>
+
+        <article class="place" data-key="sri-lanka" data-index="1" aria-label="Sri Lanka">
+          <div class="place__media"><img src="https://orangedmc.com/wp-content/uploads/2026/03/sri-lanka.webp" alt="Temple statues in Sri Lanka" width="2200" height="1400" loading="lazy" decoding="async"></div>
+          <div class="place__caption">
+            <p class="place__place">Tropical Tranquility</p>
+            <h3 class="place__name">Sri Lanka</h3>
+            <p class="place__line">A stunning confluence of tropical charm and ancient heritage.</p>
+          </div>
+          <div class="place__meta">
+            <p class="place__coords">6.93° N, 79.86° E</p>
+            <p class="place__time">Local time <b data-time="Asia/Colombo">--:--</b></p>
+            <a class="btn btn--ghost place__plan" href="#enquire">Plan this with us</a>
+          </div>
+        </article>
+
+        <article class="place" data-key="bhutan" data-index="2" aria-label="Bhutan">
+          <div class="place__media"><img src="https://orangedmc.com/wp-content/uploads/2026/02/pexels-souvenirpixels-1531660.webp" alt="Himalayan valley in Bhutan" width="2200" height="1400" loading="lazy" decoding="async" style="--pos: 50% 46%"></div>
+          <div class="place__caption">
+            <p class="place__place">Himalayan Hideaway</p>
+            <h3 class="place__name">Bhutan</h3>
+            <p class="place__line">Mystical and magical, one of the last cultural frontiers on the planet.</p>
+          </div>
+          <div class="place__meta">
+            <p class="place__coords">27.47° N, 89.64° E</p>
+            <p class="place__time">Local time <b data-time="Asia/Thimphu">--:--</b></p>
+            <a class="btn btn--ghost place__plan" href="#enquire">Plan this with us</a>
+          </div>
+        </article>
+
+        <article class="place" data-key="nepal" data-index="3" aria-label="Nepal">
+          <div class="place__media"><img src="https://orangedmc.com/wp-content/uploads/2026/02/pexels-sujeet-regmi-1968430-15290770.webp" alt="A hilltop above the clouds in Nepal" width="2200" height="1400" loading="lazy" decoding="async" style="--pos: 50% 54%"></div>
+          <div class="place__caption">
+            <p class="place__place">Mystic Mountains</p>
+            <h3 class="place__name">Nepal</h3>
+            <p class="place__line">A once-in-a-lifetime destination that tops every true adventurer’s list.</p>
+          </div>
+          <div class="place__meta">
+            <p class="place__coords">27.72° N, 85.32° E</p>
+            <p class="place__time">Local time <b data-time="Asia/Kathmandu">--:--</b></p>
+            <a class="btn btn--ghost place__plan" href="#enquire">Plan this with us</a>
+          </div>
+        </article>
+
+        <article class="place" data-key="indochina" data-index="4" aria-label="Indochina">
+          <div class="place__media"><img src="assets/imgs/indochina.webp" alt="A train crossing a viaduct through forest" width="2200" height="1400" loading="lazy" decoding="async"></div>
+          <div class="place__caption">
+            <p class="place__place">Cultural Kaleidoscope</p>
+            <h3 class="place__name">Indochina</h3>
+            <p class="place__line">Serendipity underscores the journey when you travel across Indochina.</p>
+          </div>
+          <div class="place__meta">
+            <p class="place__coords">21.03° N, 105.85° E</p>
+            <p class="place__time">Local time <b data-time="Asia/Ho_Chi_Minh">--:--</b></p>
+            <a class="btn btn--ghost place__plan" href="#enquire">Plan this with us</a>
+          </div>
+        </article>
+
+        <article class="place" data-key="japan" data-index="5" aria-label="Japan">
+          <div class="place__media"><img src="https://orangedmc.com/wp-content/uploads/2025/12/clay-banks-hwLAI5lRhdM-unsplash.webp" alt="A traditional Japanese street scene" width="2200" height="1400" loading="lazy" decoding="async"></div>
+          <div class="place__caption">
+            <p class="place__place">Ethereal Beauty</p>
+            <h3 class="place__name">Japan</h3>
+            <p class="place__line">Each spit of land has its own stamp of authenticity, which distinguishes it from the rest.</p>
+          </div>
+          <div class="place__meta">
+            <p class="place__coords">35.68° N, 139.69° E</p>
+            <p class="place__time">Local time <b data-time="Asia/Tokyo">--:--</b></p>
+            <a class="btn btn--ghost place__plan" href="#enquire">Plan this with us</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 4 · WHAT OUR TRAVELERS SAY — dual-row velocity marquee (PRM)
+         Two opposing rows of compact 1:1 cards on warm parchment. Rows quicken
+         with scroll velocity, ease to a stop on hover, and a card expands into
+         a reading panel with a cursor-following hover circle.
+         ================================================================== -->
+    <section class="travelers" id="travelers" aria-labelledby="travelers-title">
+      <div class="tn-circle" data-tn-circle aria-hidden="true"><span class="tn-circle__ring"><i></i></span></div>
+
+      <div class="travelers__head">
+        <h2 class="travelers__title" id="travelers-title" data-reveal>What Our Travelers Say</h2>
+        <p class="travelers__intro" data-reveal data-reveal-delay="60">Hear from those who’ve journeyed with Orange DMC — stories of seamless planning, authentic experiences and unforgettable memories.</p>
+      </div>
+
+      <div class="marquee-viewport">
+        <!-- Row 1 · moves right -->
+        <div class="tn-row" data-dir="1" aria-label="Guest stories, row one">
+          <div class="tn-track">
+            <figure class="tn">
+              <div class="tn__body">
+                <div class="tn__top"><span class="tn__mark" aria-hidden="true">&ldquo;</span><span class="tn__pill">India</span></div>
+                <blockquote class="tn__quote">Having travelled to India many times, the quality of service at Orange is exceptionally high. Meticulous attention to detail and constant, caring communication.</blockquote>
+                <div class="tn__meta"><span class="tn__name">Mrs. Deepali Khanna</span><span class="tn__date">Nov 2019</span></div>
+              </div>
+            </figure>
+
+            <figure class="tn">
+              <div class="tn__body">
+                <div class="tn__top"><span class="tn__mark" aria-hidden="true">&ldquo;</span><span class="tn__pill">Japan</span></div>
+                <blockquote class="tn__quote">We had the most wonderful time in Japan! Everything was beautifully planned and organised, allowing us to explore so much of the country, experience its rich culture and create memories we will cherish for years to come. A heartfelt thank you to the Orange DMC team for making this journey so special. We couldn’t have asked for a better experience and would wholeheartedly recommend Orange DMC to anyone planning a trip to Japan. We are already looking forward to coming back!</blockquote>
+                <div class="tn__meta"><span class="tn__name">Ms. Wittily Mnisi</span><span class="tn__date">November 2026</span></div>
+              </div>
+            </figure>
+
+            <figure class="tn">
+              <div class="tn__body">
+                <div class="tn__top"><span class="tn__mark" aria-hidden="true">&ldquo;</span><span class="tn__pill">India</span></div>
+                <blockquote class="tn__quote">I would like to take this opportunity to sincerely thank your team for the care and professionalism shown to us during our recent travels in India. Your dedication, patience, and respect ensured that our journey remained memorable and meaningful. It is reassuring to know that we can rely on such committed partners and guides when traveling abroad.</blockquote>
+                <div class="tn__meta"><span class="tn__name">Mr. Delwin Govender and Naidoo family</span><span class="tn__date">October 2026</span></div>
+              </div>
+            </figure>
+
+            <figure class="tn">
+              <div class="tn__body">
+                <div class="tn__top"><span class="tn__mark" aria-hidden="true">&ldquo;</span><span class="tn__pill">India</span></div>
+                <blockquote class="tn__quote">We had a wonderful Grand Tour of India, made unforgettable by our friendly, professional, and knowledgeable guide, whose enthusiasm brought every destination to life. Our driver made every journey comfortable and safe, and our dedicated concierge was always available to assist. Together, they went above and beyond our expectations. We wholeheartedly recommend Orange DMC to anyone planning a trip to India. Five stars aren’t enough!</blockquote>
+                <div class="tn__meta"><span class="tn__name">Mr. Paul &amp; Mrs. Janet Hinchcliff</span><span class="tn__date">October 2026</span></div>
+              </div>
+            </figure>
+
+            <figure class="tn">
+              <div class="tn__body">
+                <div class="tn__top"><span class="tn__mark" aria-hidden="true">&ldquo;</span><span class="tn__pill">Sri Lanka</span></div>
+                <blockquote class="tn__quote">We had a wonderful trip to Sri Lanka! All the hotels were excellent and made our 50th anniversary celebrations truly special. The meals were delightful, and our driver was exceptional — friendly, knowledgeable and professional. An excellent experience all around. Our heartfelt thanks to the entire team!</blockquote>
+                <div class="tn__meta"><span class="tn__name">Mr &amp; Mrs. Saloojee</span><span class="tn__date">October 2026</span></div>
+              </div>
+            </figure>
+
+            <figure class="tn">
+              <div class="tn__body">
+                <div class="tn__top"><span class="tn__mark" aria-hidden="true">&ldquo;</span><span class="tn__pill">India</span></div>
+                <blockquote class="tn__quote">What an incredible holiday this has been! The team at Orange was warm, friendly, and wonderfully accommodating throughout. Our driver was an absolute gem — always punctual, polite, and a true pleasure to travel with. Saying goodbye in Jaipur was not easy! We also truly appreciated the thoughtful touch of having an Orange representative at every arrival and departure — it made the journey seamless, even in the busiest moments.</blockquote>
+                <div class="tn__meta"><span class="tn__name">Ms. Shavina Chetty</span><span class="tn__date">Mar 2026</span></div>
+              </div>
+            </figure>
+
+            <figure class="tn">
+              <div class="tn__body">
+                <div class="tn__top"><span class="tn__mark" aria-hidden="true">&ldquo;</span><span class="tn__pill">India</span></div>
+                <blockquote class="tn__quote">From golf to the flavors of India, every detail was thoughtful and perfectly executed. You didn’t just host us; you truly honored the spirit of Atithi Devo Bhava.</blockquote>
+                <div class="tn__meta"><span class="tn__name">Ms. Glory Xavier</span><span class="tn__date">Feb 2026</span></div>
+              </div>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Row 2 · moves left -->
+        <div class="tn-row" data-dir="-1" aria-label="Guest stories, row two">
+          <div class="tn-track">
+            <figure class="tn">
+              <div class="tn__body">
+                <div class="tn__top"><span class="tn__mark" aria-hidden="true">&ldquo;</span><span class="tn__pill">India</span></div>
+                <blockquote class="tn__quote">An incredible journey where organizational skill met genuine heart. The perfect blend of world-class golf, seamless planning, and unforgettable memories.</blockquote>
+                <div class="tn__meta"><span class="tn__name">Ms. Anita Jopp</span><span class="tn__date">Feb 2026</span></div>
+              </div>
+            </figure>
+
+            <figure class="tn">
+              <div class="tn__body">
+                <div class="tn__top"><span class="tn__mark" aria-hidden="true">&ldquo;</span><span class="tn__pill">India</span></div>
+                <blockquote class="tn__quote">A dream first trip to India featuring everything from thoughtful welcome gifts to a magical sunrise at the Taj Mahal. Orange DMC thought of everything!</blockquote>
+                <div class="tn__meta"><span class="tn__name">Ms. Christine Gemici</span><span class="tn__date">Feb 2026</span></div>
+              </div>
+            </figure>
+
+            <figure class="tn">
+              <div class="tn__body">
+                <div class="tn__top"><span class="tn__mark" aria-hidden="true">&ldquo;</span><span class="tn__pill">India</span></div>
+                <blockquote class="tn__quote">An amazing opportunity to experience a fascinating country with 5-star efficiency. Every individual requirement was met with care and detailed planning.</blockquote>
+                <div class="tn__meta"><span class="tn__name">Ms. Monica Palao</span><span class="tn__date">Feb 2026</span></div>
+              </div>
+            </figure>
+
+            <figure class="tn">
+              <div class="tn__body">
+                <div class="tn__top"><span class="tn__mark" aria-hidden="true">&ldquo;</span><span class="tn__pill">Family</span></div>
+                <blockquote class="tn__quote">Better than the ‘First Class’ service we expected. The organization was amazing, and the guides and drivers were nothing short of exceptional.</blockquote>
+                <div class="tn__meta"><span class="tn__name">Mr. Micheal Zyla &amp; Family</span><span class="tn__date">Sept 2025</span></div>
+              </div>
+            </figure>
+
+            <figure class="tn">
+              <div class="tn__body">
+                <div class="tn__top"><span class="tn__mark" aria-hidden="true">&ldquo;</span><span class="tn__pill">Family</span></div>
+                <blockquote class="tn__quote">Thoughtful planning and seamless coordination allowed our family to simply relax and enjoy. Your warmth and attention to detail made all the difference.</blockquote>
+                <div class="tn__meta"><span class="tn__name">Col. Sachin Sood &amp; Family</span><span class="tn__date">June 2025</span></div>
+              </div>
+            </figure>
+
+            <figure class="tn">
+              <div class="tn__body">
+                <div class="tn__top"><span class="tn__mark" aria-hidden="true">&ldquo;</span><span class="tn__pill">Japan</span></div>
+                <blockquote class="tn__quote">A heartfelt thank you for a truly memorable journey through Japan. Fantastic drivers and wonderful support made this family trip simply great.</blockquote>
+                <div class="tn__meta"><span class="tn__name">Mrs. Grainne &amp; Mr. John Needleman</span><span class="tn__date">Feb 2025</span></div>
+              </div>
+            </figure>
+
+            <figure class="tn">
+              <div class="tn__body">
+                <div class="tn__top"><span class="tn__mark" aria-hidden="true">&ldquo;</span><span class="tn__pill">India</span></div>
+                <blockquote class="tn__quote">You made our Golden Triangle journey special with professional care and a patient, supportive team. A magical experience that our whole family loved.</blockquote>
+                <div class="tn__meta"><span class="tn__name">Mr. Ajeesh Lal &amp; Family</span><span class="tn__date">Dec 2023</span></div>
+              </div>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="travelers__bottom-blur" aria-hidden="true"></div>
+      <div class="travelers__bottom-fade" aria-hidden="true"></div>
+
+      <ul class="sr-only" aria-label="Guest testimonials">
+        <li>Mrs. Deepali Khanna, India, November 2019: Having travelled to India many times, the quality of service at Orange is exceptionally high. Meticulous attention to detail and constant, caring communication.</li>
+        <li>Ms. Wittily Mnisi, Japan, November 2026: We had the most wonderful time in Japan. Everything was beautifully planned and organised, allowing us to explore so much of the country and create memories we will cherish for years to come.</li>
+        <li>Mr. Delwin Govender and Naidoo family, India, October 2026: Your dedication, patience and respect ensured that our journey through India remained memorable and meaningful.</li>
+        <li>Mr. Paul and Mrs. Janet Hinchcliff, India, October 2026: A Grand Tour of India, made unforgettable by a friendly, professional and knowledgeable guide and a concierge always at hand.</li>
+        <li>Mr and Mrs. Saloojee, Sri Lanka, October 2026: All the hotels were excellent and made our 50th anniversary celebrations truly special. An excellent experience all around.</li>
+        <li>Ms. Shavina Chetty, India, March 2026: The team at Orange was warm, friendly and wonderfully accommodating throughout. Our driver was an absolute gem.</li>
+        <li>Ms. Glory Xavier, India, February 2026: From golf to the flavors of India, every detail was thoughtful and perfectly executed.</li>
+        <li>Ms. Anita Jopp, India, February 2026: An incredible journey where organizational skill met genuine heart. The perfect blend of world-class golf and unforgettable memories.</li>
+        <li>Ms. Christine Gemici, India, February 2026: A dream first trip to India, from thoughtful welcome gifts to a magical sunrise at the Taj Mahal.</li>
+        <li>Ms. Monica Palao, India, February 2026: An amazing opportunity to experience a fascinating country with 5-star efficiency.</li>
+        <li>Mr. Micheal Zyla and Family, September 2025: Better than the first-class service we expected. The guides and drivers were nothing short of exceptional.</li>
+        <li>Col. Sachin Sood and Family, June 2025: Thoughtful planning and seamless coordination allowed our family to simply relax and enjoy.</li>
+        <li>Mrs. Grainne and Mr. John Needleman, Japan, February 2025: Fantastic drivers and wonderful support made this family trip simply great.</li>
+        <li>Mr. Ajeesh Lal and Family, India, December 2023: Professional care and a patient, supportive team made our Golden Triangle journey magical.</li>
+      </ul>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 5 · THE PHOTO JOURNEY — a curved-path gallery
+         One background photograph · 4 chapters · one continuous path · CTA
+         ================================================================== -->
+    <section class="journey" id="journey" aria-labelledby="journey-title">
+      <div class="journey__stage" data-journey-stage>
+        <div class="journey__bg" aria-hidden="true">
+          <img src="assets/imgs/nepal2.jpg" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="journey__rail" data-journey-rail>
+        <svg class="journey__path" data-journey-svg aria-hidden="true" preserveAspectRatio="none">
+          <path data-journey-line d=""></path>
+          <path class="journey__path-glow" data-journey-glow d=""></path>
+        </svg>
+
+        <div class="journey__intro">
+          <p class="eyebrow">How we travel</p>
+          <h2 class="journey__title" id="journey-title">Crafting journeys that inspire.</h2>
+          <p class="journey__lede">Our meticulous process ensures every travel experience is personalised, seamless and unforgettable, from the first conversation to the journey home.</p>
+        </div>
+
+        <div class="journey__nodes" data-journey-nodes>
+          <!-- Chapters are placed from explicit stage fractions (data-x = left
+               edge, data-y = vertical centre) so the four blocks sit where the
+               design wants them; the rail in home.js is then drawn to run
+               between them. data-t only drives the reveal timing.
+               Two clean columns — 01 / 02 on the left at 0.44, 03 / 04 on the
+               right at 0.745. 04 sits on the same line as 01. The left column
+               is held clear of the intro copy so the rail can climb between
+               the two. -->
+          <!-- chapter 01 · Discover & Design -->
+          <div class="jchap" data-t="0.22" data-x="0.44" data-y="0.76">
+            <span class="jchap__num">01</span>
+            <h3 class="jchap__name">Discover &amp; Design</h3>
+            <p class="jchap__text">Every remarkable journey begins with understanding what inspires you. We explore your interests, aspirations and travel preferences to discover the experiences that make your journey truly personal.</p>
+          </div>
+
+          <!-- chapter 02 · Curate & Collaborate -->
+          <div class="jchap" data-t="0.44" data-x="0.44" data-y="0.26">
+            <span class="jchap__num">02</span>
+            <h3 class="jchap__name">Curate &amp; Collaborate</h3>
+            <p class="jchap__text">Our destination specialists bring together exceptional stays, trusted local partners and authentic experiences to create an itinerary carefully tailored to your vision.</p>
+          </div>
+
+          <!-- chapter 03 · Deliver & Delight -->
+          <div class="jchap" data-t="0.66" data-x="0.745" data-y="0.26">
+            <span class="jchap__num">03</span>
+            <h3 class="jchap__name">Deliver &amp; Delight</h3>
+            <p class="jchap__text">From seamless logistics to thoughtful on-ground assistance, every detail is carefully coordinated to ensure your journey unfolds effortlessly.</p>
+          </div>
+
+          <!-- chapter 04 · Reflect & Evolve — level with chapter 01 -->
+          <div class="jchap" data-t="0.86" data-x="0.745" data-y="0.76">
+            <span class="jchap__num">04</span>
+            <h3 class="jchap__name">Reflect &amp; Evolve</h3>
+            <p class="jchap__text">The memories continue long after the journey ends. Your experiences and feedback inspire us to continuously refine the journeys we create.</p>
+          </div>
+
+          <!-- Closing CTA — rides the rail at the end of the drawn path -->
+          <div class="journey__cta-wrap" data-t="0.98">
+            <a class="journey__cta" href="#enquire">Let’s create your journey</a>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SECTION 6 · TRADE SHOWS — pinned star-chart plate + 12 scrolling cities
+         ================================================================== -->
+    <section class="ts" id="tradeshows" aria-labelledby="ts-title">
+      <div class="seam seam--top" aria-hidden="true">
+        <div class="seam__color"></div>
+        <div class="seam__aurora"><span class="seam__orb seam__orb--a"></span><span class="seam__orb seam__orb--b"></span><span class="seam__orb seam__orb--c"></span></div>
+        <div class="seam__blur"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="seam__dither"></div>
+      </div>
+
+      <div class="ts__bg-grain" aria-hidden="true"></div>
+
+      <div class="ts__inner">
+        <header class="ts__head">
+          <div class="ts__head-main">
+            <p class="ts__eyebrow">Transcending Travel</p>
+            <h2 class="ts__title" id="ts-title">Meet Orange DMC at Global Trade Shows</h2>
+          </div>
+          <div class="ts__head-aside">
+            <p class="ts__intro">We’ll be attending leading travel trade shows come say hello and explore how we can support your itineraries and partnerships.</p>
+            <p class="ts__note">Dates may be subject to change by the organiser.</p>
+          </div>
+        </header>
+
+        <div class="ts__grid">
+          <div class="ts__platecol">
+            <figure class="ts__plate" data-ts-plate aria-hidden="true">
+              <svg class="ts__svg" data-ts-svg viewBox="0 0 930 608" preserveAspectRatio="xMidYMid meet"></svg>
+            </figure>
+          </div>
+
+          <div class="ts__listcol" data-ts-listcol>
+            <ol class="ts__list" data-ts-list></ol>
+          </div>
+        </div>
+      </div>
+
+      <div class="ts-ring" data-ts-ring aria-hidden="true"></div>
+      <div class="ts-card" data-ts-card aria-hidden="true">
+        <div class="ts-card__frame">
+          <span class="ts-card__tick ts-card__tick--tl"></span>
+          <span class="ts-card__tick ts-card__tick--tr"></span>
+          <span class="ts-card__tick ts-card__tick--bl"></span>
+          <span class="ts-card__tick ts-card__tick--br"></span>
+          <div class="ts-card__media" data-ts-card-media></div>
+        </div>
+        <div class="ts-card__cap">
+          <span data-ts-card-num>FIG. 01</span>
+          <span data-ts-card-city>Austin</span>
+        </div>
+      </div>
+
+      <div class="seam seam--bottom" aria-hidden="true">
+        <div class="seam__color"></div>
+        <div class="seam__aurora"><span class="seam__orb seam__orb--a"></span><span class="seam__orb seam__orb--b"></span><span class="seam__orb seam__orb--c"></span></div>
+        <div class="seam__blur"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="seam__dither"></div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         Start planning — the enquiry flow every CTA points to
+         ================================================================== -->
+    <section class="consult" id="enquire" aria-labelledby="consult-title">
+      <div class="consult__bg" aria-hidden="true">
+        <img src="assets/imgs/nepal2.jpg" alt="" width="2200" height="1400" loading="lazy" decoding="async">
+      </div>
+      <div class="consult__inner">
+        <div class="consult__intro">
+          <h2 class="consult__title" id="consult-title">Start planning your journey.</h2>
+          <p class="consult__text">Tell us a little about the journey you have in mind and a member of our team will be in touch personally, within 24 hours.</p>
+          <p class="consult__line">Luxury is in the Experience.</p>
+          <div class="consult__contact">
+            <p>Speak with our concierge</p>
+            <p><a class="link" href="tel:+911244225786">+91 124 4225786</a></p>
+            <p><a class="link" href="mailto:info@orangedmc.com">info@orangedmc.com</a></p>
+          </div>
+        </div>
+
+        <div class="consult__panel glass">
+          <form class="form" novalidate>
+            <div class="field">
+              <label for="f-name">Your name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" autocapitalize="words" enterkeyhint="next" required>
+            </div>
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" enterkeyhint="next" required>
+            </div>
+            <div class="field field--wide">
+              <label for="f-phone">Phone <span class="field__opt">(optional)</span></label>
+              <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" enterkeyhint="next">
+            </div>
+            <div class="field field--wide">
+              <label for="f-notes">Anything you would like us to know <span class="field__opt">(optional)</span></label>
+              <textarea id="f-notes" name="notes" rows="3"></textarea>
+            </div>
+            <div class="form__actions">
+              <button class="btn" type="submit">Start planning your journey</button>
+              <p class="form__error" role="alert" hidden>Please add your name and an email address so we can reply.</p>
+            </div>
+          </form>
+          <div class="form__done" role="status" tabindex="-1" hidden>
+            <p class="form__done-title">You’re all set!</p>
+            <p>Thank you. Our dedicated representative will connect with you within the next 24 hours.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Stay Inspired, Stay Connected (exact match to live orangedmc.com) -->
+  <section class="signup" id="signup" aria-labelledby="signup-title">
+    <div class="signup__inner">
+      <p class="eyebrow" data-reveal>Newsletter</p>
+      <h2 class="signup__title" id="signup-title" data-reveal data-reveal-delay="60">Stay Inspired, Stay Connected</h2>
+      <p class="signup__text" data-reveal data-reveal-delay="120">Join our community to receive destination highlights, travel insights, and curated experiences delivered straight to your inbox.</p>
+      <form class="signup__form" action="https://orangedmc.com/" method="post" data-signup novalidate>
+        <div class="signup__field">
+          <label for="news-email">Email</label>
+          <input id="news-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Email" required aria-required="true">
+        </div>
+        <div class="signup__honeypot" aria-hidden="true">
+          <label for="news-website">Website</label>
+          <input id="news-website" type="text" tabindex="-1" autocomplete="off" name="website_url" value="">
+        </div>
+        <button class="btn" type="submit">Subscribe Now</button>
+        <p class="signup__error" role="alert" hidden>Please enter a valid email address.</p>
+        <p class="signup__done" role="status" hidden>Thank you — you’re on the list.</p>
+        <p class="signup__note">We keep your details private and you can unsubscribe at any time.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer (exact structure, copy, and links from live orangedmc.com) -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img class="footer__mark" src="assets/logo/orange-dmc-emblem.svg" alt="Orange DMC logo" width="130" height="130" loading="lazy" decoding="async">
+          <h3 class="footer__tag">Orange DMC</h3>
+          <p class="footer__lead">Orange DMC is your premier destination management company specializing in tailor-made journeys and authentic travel experiences across Asia and beyond. We connect travelers with curated adventures, sustainable travel solutions, and local insights for unforgettable memories.</p>
+          <p class="footer__copy">© Orange DMC 2026 | All Rights Reserved</p>
+        </div>
+
+        <div class="footer__cols">
+          <div class="footer__col">
+            <h3>Quick Links</h3>
+            <nav aria-label="Quick Links">
+              <ul>
+                <li><a href="https://orangedmc.com/">Home</a></li>
+                <li><a href="https://orangedmc.com/destinations/">Destinations</a></li>
+                <li><a href="IT1/index.html">Itineraries</a></li>
+                <li><a href="https://orangedmc.com/services/">Services</a></li>
+                <li><a href="https://orangedmc.com/orang-ed-experiences/">Orang-ED Experiences</a></li>
+                <li><a href="blog/index.html">Blog</a></li>
+                <li><a href="https://orangedmc.com/about/">About</a></li>
+                <li><a href="https://orangedmc.com/contact/">Contact</a></li>
+                <li><a href="https://orangedmc.com/csr/">CSR</a></li>
+              </ul>
+            </nav>
+          </div>
+
+          <div class="footer__col">
+            <h3>Legal &amp; Compliance</h3>
+            <nav aria-label="Legal &amp; Compliance">
+              <ul>
+                <li><a href="https://orangedmc.com/payments/">Payments</a></li>
+                <li><a href="https://orangedmc.com/privacy-policy/">Privacy Policy</a></li>
+                <li><a href="https://orangedmc.com/terms-conditions/">Terms &amp; Conditions</a></li>
+                <li><a href="https://orangedmc.com/refunds-cancellations/">Refunds &amp; Cancellations</a></li>
+              </ul>
+            </nav>
+          </div>
+
+          <div class="footer__col">
+            <h3>Other Links</h3>
+            <p class="footer__inline-links">
+              <a href="https://www.instagram.com/orangedmc.india/">IN</a>
+              <span aria-hidden="true">|</span>
+              <a href="https://www.linkedin.com/company/orange-the-destination-management-company/?originalSubdomain=in">LI</a>
+              <span aria-hidden="true">|</span>
+              <a href="https://www.facebook.com/orangedmc/">FB</a>
+              <span aria-hidden="true">|</span>
+              <a href="https://www.youtube.com/@Orangedmcindia">YT</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js" defer></script>
+  <script src="js/hero.js" defer></script>
+  <script src="js/shared.js" defer></script>
+  <script src="js/home.js" defer></script>
+  <script src="js/global-presence/globe-math.js" defer></script>
+  <script src="js/global-presence/geo-110m.js" defer></script>
+  <script src="js/global-presence/places.js" defer></script>
+  <script src="js/global-presence/global-presence.js" defer></script>
+  <script src="js/trade-shows/plate-math.js" defer></script>
+  <script src="js/trade-shows/shows.js" defer></script>
+  <script src="js/trade-shows/trade-shows.js" defer></script>
+</body>
+</html>

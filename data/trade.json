@@ -1,0 +1,79 @@
+{
+ "heading": "Meet Orange DMC at Global Trade Shows.",
+ "intro": "We’ll be attending leading travel trade shows come say hello and explore how we can support your itineraries and partnerships.",
+ "source": "PDFS/itineries.pdf p3-4",
+ "shows": [
+  {
+   "show": "Austin, USA",
+   "dates": "8 to 11 Jun 2026",
+   "city": "Austin",
+   "country": "USA"
+  },
+  {
+   "show": "OTDYKH Leisure (Moscow)",
+   "dates": "2 to 4 Sep 2026",
+   "city": "Moscow",
+   "country": "Russia"
+  },
+  {
+   "show": "ILTM North America (Bahamas)",
+   "dates": "28 Sep to 1 Oct 2026",
+   "city": "Bahamas",
+   "country": "The Bahamas"
+  },
+  {
+   "show": "TTG Rimini",
+   "dates": "14 to 16 Oct 2026",
+   "city": "Rimini",
+   "country": "Italy"
+  },
+  {
+   "show": "ITB Asia (Singapore)",
+   "dates": "21 to 23 Oct 2026",
+   "city": "Singapore",
+   "country": "Singapore"
+  },
+  {
+   "show": "WTM London",
+   "dates": "3 Nov – 5 Nov 2026",
+   "city": "London",
+   "country": "United Kingdom"
+  },
+  {
+   "show": "ILTM Cannes",
+   "dates": "30 Nov to 3 Dec 2026",
+   "city": "Cannes",
+   "country": "France"
+  },
+  {
+   "show": "Reiselivsmessen (Oslo)",
+   "dates": "9 to 11 Jan 2027",
+   "city": "Oslo",
+   "country": "Norway"
+  },
+  {
+   "show": "Travel Match (Oslo)",
+   "dates": "14 Jan 2027",
+   "city": "Oslo",
+   "country": "Norway"
+  },
+  {
+   "show": "Matka (Helsinki)",
+   "dates": "21 to 24 Jan 2027",
+   "city": "Helsinki",
+   "country": "Finland"
+  },
+  {
+   "show": "MITT (Moscow)",
+   "dates": "26 to 28 Jan 2027",
+   "city": "Moscow",
+   "country": "Russia"
+  },
+  {
+   "show": "ITB Berlin",
+   "dates": "16 to 18 Mar 2027",
+   "city": "Berlin",
+   "country": "Germany"
+  }
+ ]
+}
